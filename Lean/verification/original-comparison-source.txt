@@ -1,0 +1,43 @@
+Original comparison source re-elaboration
+Repository https://github.com/homeowmorphism/riemann-hypothesis-original.git
+Git commit 40e56bab026552e089d7afcfeff08d2defb9c005
+Tree path src/Development/AutomorphicArithmetic/PrimitiveCosets/LevelGmLeOnFamilyScales.lean
+Git blob SHA-1 de994949e6fd2d7238cfcb1c19d361ccdfe904fc
+Git blob SHA-256 978ad99fd0d9e2dc25af57715030516195b629ccd9d5a114451fc5402f1d1426
+Git blob size 2182 bytes
+Frozen checkout raw blob SHA-1 9cc138d34f9959a44a600eeccccea1cc4c7b26d3
+Frozen checkout contains 2221 bytes, including 39 CRLF pairs
+Frozen checkout equals committed blob byte-for-byte: False
+Frozen checkout after CRLF-to-LF equals committed blob byte-for-byte: True
+Compiler input materialized directly from git cat-file blob de994949e6fd2d7238cfcb1c19d361ccdfe904fc
+Compiler input equals committed blob byte-for-byte: True
+Compiler input raw Git blob SHA-1 de994949e6fd2d7238cfcb1c19d361ccdfe904fc
+Pinned toolchain Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Pinned mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+Restored upstream .olean closure: 754
+Fresh library populated with 753 dependency .oleans; target .olean excluded before compilation.
+Original closure directory is excluded from LEAN_PATH. Direct source imports:
+  Development.AutomorphicArithmetic.PrimitiveCosets.WindowInequalityOfArtinInputs
+  Formalism.SharpRestriction.GlobalSchurBounds.TieGlobal
+  Formalism.SharpRestriction.RamificationFrobenius.TotientGaloisClasses.FrameFacts
+LEAN_PATH C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\original-port\comparison-source-lwifem04\lib;C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\upstream-original\.lake\packages\aesop\.lake\build\lib\lean;C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\upstream-original\.lake\packages\batteries\.lake\build\lib\lean;C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\upstream-original\.lake\packages\Cli\.lake\build\lib\lean;C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\upstream-original\.lake\packages\importGraph\.lake\build\lib\lean;C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\upstream-original\.lake\packages\LeanSearchClient\.lake\build\lib\lean;C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\upstream-original\.lake\packages\mathlib\.lake\build\lib\lean;C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\upstream-original\.lake\packages\plausible\.lake\build\lib\lean;C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\upstream-original\.lake\packages\proofwidgets\.lake\build\lib\lean;C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\upstream-original\.lake\packages\Qq\.lake\build\lib\lean
+
+Re-elaborate the original source into a fresh scratch library
+Directory C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\original-port\comparison-source-lwifem04\src
+C:\Users\Lenovo\.elan\toolchains\leanprover--lean4---v4.33.1\bin\lean.exe -j 2 --tstack=400000 -R C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\original-port\comparison-source-lwifem04\src -o C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\original-port\comparison-source-lwifem04\lib\Development\AutomorphicArithmetic\PrimitiveCosets\LevelGmLeOnFamilyScales.olean C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\original-port\comparison-source-lwifem04\src\Development\AutomorphicArithmetic\PrimitiveCosets\LevelGmLeOnFamilyScales.lean
+Compiler output begins
+Compiler output ends
+Exit code 0
+New .olean size 889184 bytes
+New .olean SHA-256 ecd7ade2d5ab966f672b8e4396580633f9007179fc9143be5080294e0efe3693
+
+Import the freshly rebuilt module and check its exported theorem and axioms
+Directory C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\original-port\comparison-source-lwifem04
+C:\Users\Lenovo\.elan\toolchains\leanprover--lean4---v4.33.1\bin\lean.exe -j 2 --tstack=400000 -R C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\original-port\comparison-source-lwifem04 C:\Users\Lenovo\Downloads\hilbert-polya\Lean\.lake\original-port\comparison-source-lwifem04\OriginalComparisonProbe.lean
+Compiler output begins
+UpperTheory.Comparison₂.level_gm_le_on_family_scales (Λ : Formalism.HC.Level) :
+  Formalism.HC.ChebyshevInequalityOnWindows (fun {eps} Fm => Fm.toFamCore)
+    (fun {eps} Fm => Formalism.MainNotions.ChainTied Fm) Λ
+'UpperTheory.Comparison₂.level_gm_le_on_family_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler output ends
+Exit code 0

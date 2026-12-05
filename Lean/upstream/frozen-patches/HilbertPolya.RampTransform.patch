@@ -1,0 +1,11 @@
+--- a/HilbertPolya/RampTransform.lean
++++ b/HilbertPolya/RampTransform.lean
+@@ -101,7 +101,7 @@
+   · filter_upwards with t w _
+     have hh := ((((hasDerivAt_id' w).sub_const (1/2)).neg.mul_const (t : ℂ)).cexp).const_mul
+       ((normalizedRamp t : ℂ) * (-(t : ℂ))^j)
+-    convert hh using 1 <;> simp [rampIntegrand, pow_succ] <;> ring
++    convert hh using 1 <;> first | rfl | (try simp [rampIntegrand, pow_succ]) <;> ring
+ 
+ theorem iteratedDeriv_rampTransform (j : ℕ) {s : ℂ} (hs : 1 < s.re) :
+     iteratedDeriv j rampTransform s = ∫ t in Ici (0 : ℝ), rampIntegrand j s t := by

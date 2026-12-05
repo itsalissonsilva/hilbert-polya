@@ -1,0 +1,98 @@
+Checking HilbertPolya.PrimeWindow
+Checking WindowNormalization
+'HilbertPolya.Weil.conductorOne_gm_eq_ramp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.sparse_of_conductorOne_family_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NativeFamilyWindows
+UpperTheory.Comparison₂.level_gm_le_on_family_scales (Λ : Formalism.HC.Level) :
+  Formalism.HC.ChebyshevInequalityOnWindows (fun {eps} Fm => Fm.toFamCore)
+    (fun {eps} Fm => Formalism.MainNotions.ChainTied Fm) Λ
+'UpperTheory.Comparison₂.level_gm_le_on_family_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem HilbertPolya.Original.conductorOneFamilySupply_of_top : UpperTheory.Top.TopG →
+  GlobalTheory.EX.HostExW (3 / 2) (UpperTheory.Top.GChi Formalism.HC.PChar.one).req →
+    HilbertPolya.Original.ConductorOneFamilySupply :=
+fun top host =>
+  Exists.casesOn
+    (top (3 / 2) (UpperTheory.Top.GChi Formalism.HC.PChar.one)
+      (Mathlib.Meta.NormNum.isNNRat_lt_true
+        (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one))
+        (Mathlib.Meta.NormNum.isNNRat_div
+          (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+            (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+            (Mathlib.Meta.NormNum.isNNRat_inv_pos
+              (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))))
+            (Eq.refl (Nat.mul 3 1)) (Eq.refl 2)))
+        (Eq.refl true))
+      host fun {eps} => UpperTheory.Top.hypV_of_cls Formalism.HC.PChar.one (3 / 2))
+    fun eD h =>
+    Exists.casesOn h fun eL h =>
+      Exists.casesOn h fun e₀ h =>
+        And.casesOn h fun hpos hfam =>
+          Exists.intro (eD + eL + 7)
+            (Exists.intro e₀
+              ⟨hpos, fun e he hsmall =>
+                Exists.casesOn (hfam e he hsmall) fun Fm h =>
+                  And.casesOn h fun hcls htied =>
+                    Exists.casesOn
+                      (UpperTheory.Comparison₂.level_gm_le_on_family_scales
+                        (Formalism.HC.Level.cyc Formalism.HC.PChar.one) eD eL e he Fm
+                        (UpperTheory.Top.eFamC_of_cls Formalism.HC.PChar.one (3 / 2) Fm hcls) htied)
+                      fun X hX =>
+                      Exists.intro Fm.Win
+                        ⟨(Formalism.HC.windows_iff Fm.toFamCore (3 / 2)).mp hcls.left, Exists.intro X hX⟩⟩)
+'HilbertPolya.Original.conductorOneFamilySupply_of_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NativeSparseFromSupply
+@[reducible] def HilbertPolya.Original.ConductorOneWindowScale : Prop :=
+Formalism.HC.ChebyshevInequalityAtWindowScale (fun {eps} Fm => Fm.toFamCore)
+  (fun {eps} Fm => Formalism.MainNotions.ChainTied Fm) (3 / 2) (Formalism.HC.Level.cyc Formalism.HC.PChar.one)
+theorem HilbertPolya.Original.conductorOneWindowScale_of_top : UpperTheory.Top.TopG →
+  GlobalTheory.EX.HostExW (3 / 2) (UpperTheory.Top.GChi Formalism.HC.PChar.one).req →
+    HilbertPolya.Original.ConductorOneWindowScale :=
+fun top host =>
+  Exists.casesOn
+    (top (3 / 2) (UpperTheory.Top.GChi Formalism.HC.PChar.one)
+      (Mathlib.Meta.NormNum.isNNRat_lt_true
+        (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one))
+        (Mathlib.Meta.NormNum.isNNRat_div
+          (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+            (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+            (Mathlib.Meta.NormNum.isNNRat_inv_pos
+              (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))))
+            (Eq.refl (Nat.mul 3 1)) (Eq.refl 2)))
+        (Eq.refl true))
+      host fun {eps} => UpperTheory.Top.hypV_of_cls Formalism.HC.PChar.one (3 / 2))
+    fun eD h =>
+    Exists.casesOn h fun eL h =>
+      Exists.casesOn h fun e₀ h =>
+        And.casesOn h fun hpos hfam =>
+          Exists.intro eD
+            (Exists.intro eL
+              (Exists.intro e₀
+                ⟨hpos, fun e he hsmall =>
+                  Exists.casesOn (hfam e he hsmall) fun Fm h =>
+                    And.casesOn h fun hcls htied =>
+                      Exists.intro Fm
+                        ⟨UpperTheory.Top.eFamC_of_cls Formalism.HC.PChar.one (3 / 2) Fm hcls, ⟨hcls.left, htied⟩⟩⟩))
+'HilbertPolya.Original.conductorOneWindowScale_of_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem HilbertPolya.Original.sparsePrimeWindows_of_windowScale : HilbertPolya.Original.ConductorOneWindowScale →
+  HilbertPolya.Weil.SparsePrimeWindows :=
+fun supply =>
+  Exists.casesOn supply fun eD h =>
+    Exists.casesOn h fun eL h =>
+      Exists.casesOn h fun e₀ h =>
+        And.casesOn h fun hpos hfam =>
+          HilbertPolya.Weil.sparse_of_conductorOne_family_windows hpos fun e he hsmall =>
+            Exists.casesOn (hfam e he hsmall) fun Fm h =>
+              And.casesOn h fun heFam right =>
+                And.casesOn right fun hwin htied =>
+                  Exists.intro Fm.Win
+                    ⟨(Formalism.HC.windows_iff Fm.toFamCore (3 / 2)).mp hwin,
+                      UpperTheory.Comparison₂.level_gm_le_on_family_scales
+                        (Formalism.HC.Level.cyc Formalism.HC.PChar.one) eD eL e he Fm heFam htied⟩
+'HilbertPolya.Original.sparsePrimeWindows_of_windowScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem HilbertPolya.Original.sparsePrimeWindows_of_original_family : UpperTheory.Top.TopG →
+  GlobalTheory.EX.HostExW (3 / 2) (UpperTheory.Top.GChi Formalism.HC.PChar.one).req →
+    HilbertPolya.Weil.SparsePrimeWindows :=
+fun top host =>
+  HilbertPolya.Original.sparsePrimeWindows_of_windowScale
+    (HilbertPolya.Original.conductorOneWindowScale_of_top top host)
+'HilbertPolya.Original.sparsePrimeWindows_of_original_family' depends on axioms: [propext, Classical.choice, Quot.sound]

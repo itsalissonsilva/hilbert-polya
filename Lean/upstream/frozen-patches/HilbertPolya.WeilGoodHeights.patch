@@ -1,0 +1,12 @@
+--- a/HilbertPolya/WeilGoodHeights.lean
++++ b/HilbertPolya/WeilGoodHeights.lean
+@@ -71,7 +71,8 @@
+     have h := hcount (n+5) (by omega)
+     push_cast at h
+     have hd : (s.card:ℝ) ≤ xiDiskCount R := by exact_mod_cast disk_card_le_count R
+-    exact hd.trans (by convert h using 1 <;> ring)
++    have hadd : (n : ℝ) + 5 + 1 = n + 6 := by ring
++    exact hd.trans (by simpa only [R, hadd] using h)
+   have hD : 1 ≤ ((n:ℝ)+6)^2 := by nlinarith [sq_nonneg (n:ℝ)]
+   have hlow : 1/(2*(B+1)*((n:ℝ)+6)^2) ≤ 1/(2*((s.card:ℝ)+1)) := by
+     apply one_div_le_one_div_of_le (by positivity)

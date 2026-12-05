@@ -1,0 +1,13 @@
+--- a/HilbertPolya/GammaBoundary.lean
++++ b/HilbertPolya/GammaBoundary.lean
+@@ -161,7 +161,9 @@
+   have hnorm : ‖archTerm f f r‖ ≤ P*(1+|r|)*‖fourier f.val r‖*C₀ := by
+     unfold archTerm
+     rw [norm_div,norm_mul,norm_mul,Complex.norm_real,Real.norm_eq_abs,norm_star]
+-    apply le_trans (div_le_self (by positivity) (by norm_num [norm_mul]; linarith [Real.pi_gt_three]))
++    apply le_trans (div_le_self (by positivity) (by
++      norm_num [norm_mul, abs_of_pos Real.pi_pos]
++      linarith [Real.pi_gt_three]))
+     gcongr
+     · exact hW r
+     · exact e₀ r

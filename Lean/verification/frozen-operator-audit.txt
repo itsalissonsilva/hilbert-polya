@@ -1,0 +1,62 @@
+theorem HilbertPolya.Weil.mixedWeil_explicitFormula : HilbertPolya.Weil.MixedExplicitFormula :=
+Exists.casesOn HilbertPolya.Weil.xi_good_horizontal_sequence fun M h =>
+  And.casesOn h fun hM right =>
+    Exists.casesOn right fun T h =>
+      And.casesOn h fun ht right =>
+        And.casesOn right fun hp right =>
+          And.casesOn right fun hb hL =>
+            HilbertPolya.Weil.mixedExplicitFormula_of_heights T ht hp hb 4 M hM fun n x hx =>
+              hL n (↑x + ↑(T n) * Complex.I)
+                (Eq.mpr
+                  (id
+                    (congrFun'
+                      (congrArg LE.le
+                        (congrArg abs
+                          (Eq.trans
+                            (congrArg (HAdd.hAdd x)
+                              (Eq.trans (Complex.mul_re (↑(T n)) Complex.I)
+                                (Eq.trans (congr (congrArg HSub.hSub (mul_zero (T n))) (mul_one 0)) (sub_self 0))))
+                            (add_zero x))))
+                      1))
+                  (abs_le.mpr hx))
+                (of_eq_true
+                  (Eq.trans
+                    (congrFun'
+                      (congrArg Eq
+                        (Eq.trans
+                          (congrArg abs
+                            (Eq.trans
+                              (congrArg (HAdd.hAdd 0)
+                                (Eq.trans (Complex.mul_im (↑(T n)) Complex.I)
+                                  (Eq.trans (congr (congrArg HAdd.hAdd (mul_one (T n))) (mul_zero 0))
+                                    (add_zero (T n)))))
+                              (zero_add (T n))))
+                          (abs_of_pos (hp n))))
+                      (T n))
+                    (eq_self (T n))))
+'HilbertPolya.Weil.mixedWeil_explicitFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows : ∀ (hw : HilbertPolya.Weil.SparsePrimeWindows),
+  have transfer := ⋯;
+  IsSelfAdjoint HilbertPolya.Weil.generator ∧
+    {s | HilbertPolya.IsNontrivialZetaZero s} =
+        (fun z => 1 / 2 + Complex.I * z) '' HilbertPolya.partialSpectrum HilbertPolya.Weil.generator ∧
+      ∃ e,
+        (∀ (f : HilbertPolya.Weil.TestVector) (γ : ↑HilbertPolya.lineOrdinates),
+            ↑(e (HilbertPolya.FormCompletion.embed f)) γ = HilbertPolya.Weil.sample (HilbertPolya.Weil.asTest f) γ) ∧
+          ∀ (x y : HilbertPolya.Weil.Space),
+            (x, y) ∈ HilbertPolya.Weil.generator.graph ↔
+              ∀ (γ : ↑HilbertPolya.lineOrdinates), ↑(e y) γ = ↑↑γ * ↑(e x) γ :=
+fun hw =>
+  have hs :=
+    HilbertPolya.Weil.prime_dilation_spectral_theorem (HilbertPolya.Weil.primeCutoffTransfer_of_sparsePrimeWindows hw)
+      HilbertPolya.Weil.mixedWeil_explicitFormula;
+  ⟨hs.left,
+    ⟨hs.right,
+      HilbertPolya.Weil.prime_dilation_fourier_model (HilbertPolya.Weil.primeCutoffTransfer_of_sparsePrimeWindows hw)
+        HilbertPolya.Weil.mixedWeil_explicitFormula⟩⟩
+'HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.sample_norm_sq (f : ↥HilbertPolya.Weil.tests) (γ : ↑HilbertPolya.lineOrdinates) :
+  ‖HilbertPolya.Weil.sample f γ‖ ^ 2 = ↑(HilbertPolya.zeroMultiplicity γ) * ‖HilbertPolya.Weil.fourier ↑f ↑γ‖ ^ 2
+HilbertPolya.diagonal_eigenvector_single.{u_1} {ι : Type u_1} [DecidableEq ι] {a : ι → ℝ} (ha : Function.Injective a)
+  (i : ι) {x : ↥(HilbertPolya.HilbertSeq ι)} (hx : HilbertPolya.DiagonalGraph a x (↑(a i) • x)) :
+  x = lp.single 2 i (↑x i)

@@ -1,0 +1,67 @@
+--- a/HilbertPolya/PrimeJumps.lean
++++ b/HilbertPolya/PrimeJumps.lean
+@@ -25,9 +25,8 @@
+   · intro t _
+     have hc := (contDiff_infty_iff_deriv.mp hC).1 t
+     have hd := (contDiff_infty_iff_deriv.mp hC').1 t
+-    convert ((hP t).mul hd.hasDerivAt).sub ((hV t).mul hc.hasDerivAt) using 1
+-    unfold testOperator
+-    ring
++    convert ((hP t).mul hd.hasDerivAt).sub ((hV t).mul hc.hasDerivAt) using 1 <;>
++      first | rfl | (unfold testOperator; ring)
+   · exact ((hPc.mul (hC''.continuous.sub (hC.continuous.div_const 4))).sub
+       (hG.mul hC.continuous)).intervalIntegrable _ _
+ 
+@@ -43,16 +42,12 @@
+   convert (((hasDerivAt_id t).neg).div_const 2).exp using 1 <;> simp [id_eq] <;> ring
+ 
+ private theorem atom_deriv (n : ℕ) (t : ℝ) : HasDerivAt (atom n) (speed n t) t := by
+-  convert ((expHalf t).div_const (n : ℝ)).sub (expNegHalf t) using 1
+-  · rfl
+-  · unfold speed
+-    ring
++  convert ((expHalf t).div_const (n : ℝ)).sub (expNegHalf t) using 1 <;>
++    first | rfl | (unfold speed; ring)
+ 
+ private theorem speed_deriv (n : ℕ) (t : ℝ) : HasDerivAt (speed n) (atom n t / 4) t := by
+-  convert (((expHalf t).div_const (n : ℝ)).add (expNegHalf t)).div_const 2 using 1
+-  · rfl
+-  · unfold atom
+-    ring
++  convert (((expHalf t).div_const (n : ℝ)).add (expNegHalf t)).div_const 2 using 1 <;>
++    first | rfl | (unfold atom; ring)
+ 
+ private theorem atom_factor (n : ℕ) (t : ℝ) :
+     Real.exp (-t/2) * (Real.exp t / n - 1) = atom n t := by
+@@ -110,15 +105,11 @@
+   let P := fun t : ℝ => (k-t)*Real.exp (t/2)
+   let V := fun t : ℝ => ((k-t)/2-1)*Real.exp (t/2)
+   have hP (t : ℝ) : HasDerivAt P (V t) t := by
+-    convert ((hasDerivAt_id t).const_sub k).mul (expHalf t) using 1
+-    · rfl
+-    · dsimp [V]
+-      ring
++    convert ((hasDerivAt_id t).const_sub k).mul (expHalf t) using 1 <;>
++      first | rfl | (dsimp [V]; ring)
+   have hV (t : ℝ) : HasDerivAt V (P t/4 + -Real.exp (t/2)) t := by
+-    convert ((((hasDerivAt_id t).const_sub k).div_const 2).sub_const 1).mul (expHalf t) using 1
+-    · rfl
+-    · dsimp [P]
+-      ring
++    convert ((((hasDerivAt_id t).const_sub k).div_const 2).sub_const 1).mul (expHalf t) using 1 <;>
++      first | rfl | (dsimp [P]; ring)
+   have hw := wronskian hC hP hV (show Continuous (fun t : ℝ => -Real.exp (t/2)) by fun_prop) a b
+   have hc := (contDiff_infty_iff_deriv.mp (contDiff_infty_iff_deriv.mp hC).2).2.continuous
+   have hpc : Continuous P := continuous_iff_continuousAt.mpr fun t => (hP t).continuousAt
+@@ -229,9 +220,8 @@
+     by_cases hx : Real.log (n : ℝ) < t <;> simp [gated, packet, Set.mem_Ioi, hx, mul_assoc]
+   have hisum : IntervalIntegrable (fun t => ∑ n ∈ S, ArithmeticFunction.vonMangoldt n * packet n t)
+       volume 0 b := by
+-    convert IntervalIntegrable.sum S hi using 1
+-    funext t
+-    simp only [Finset.sum_apply]
++    convert IntervalIntegrable.sum S hi using 1 <;>
++      first | rfl | (funext t; simp only [Finset.sum_apply])
+   rw [heq, intervalIntegral.integral_add hisum
+     (hc.intervalIntegrable _ _), intervalIntegral.integral_finsetSum hi, smooth_center hC 0 b ha ha' hb hb']
+   rw [sub_eq_add_neg]

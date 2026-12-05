@@ -1,0 +1,41 @@
+Verified every Lean source blob against Git commit 40e56bab026552e089d7afcfeff08d2defb9c005
+Original project modules read: 175187
+151286 Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+157604 Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.VwinOfRow
+26673 Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.RecTExists
+66168 Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc
+Union of original module imports: 175173
+Roots already provided by other listed roots:
+  Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.RecTExists
+Objects in this union already present: 754
+Objects missing from this union: 174419
+Project modules outside this union:
+  Development.AutomorphicArithmetic.AutomorphicVarieties.SmallClassNumbers.ClassNumberThree
+  Development.AutomorphicArithmetic.AutomorphicVarieties.SmallClassNumbers.CorGKOf
+  Development.AutomorphicArithmetic.AutomorphicVarieties.SmallClassNumbers.LenEqZeroIff
+  Development.AutomorphicArithmetic.AutomorphicVarieties.SmallClassNumbers.OnePoint
+  Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip
+  Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane
+  Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion
+  Formalism.GammaFactorNonvanishing.CritLine
+  Formalism.GammaFactorNonvanishing.RhOfRight
+  Main
+  Statements
+  Supplements.Kernels.MainTheorems
+  Supplements.Kernels.MainTheoremsAll
+  Supplements.Kernels.MainTheoremsCritical
+Declaration locations:
+CompanionTheory.ThickeningEstimates.LieGroupReduction.MetaplecticRepresentation.ContinuousOm:150  TopG
+Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.CongruenceLevelEqDepthSucc:372  TopG
+Development.AbelianVarietyTheory.Definitions.GlobalTwisting.ThinScalesIffHostBound:120  HostExW
+Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.VwinOfRow:4  UpperTheory.One.vwin_of_row
+Development.AutomorphicArithmetic.CharacterBoxes.DivinNOfHypV:13  FamilyClassConnected
+Development.AutomorphicArithmetic.CharacterBoxes.SupplyChi:8  UpperTheory.Top.supplyChi
+Development.AutomorphicArithmetic.CharacterBoxes.ZeroFreeAllOfTopG:12  TopG
+Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc:6  galoisLocalGlobalStrong_recParameter
+Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.RecTExists:20  UpperTheory.Zero.LLC.recTExists
+Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ShapeOf:31  GlobalTheory.Fc.forall_goal_of_shape_of_hyps
+Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses:44  nonempty_hyps_definite_side_of_closed_bound
+Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.TopShape:33  UpperTheory.Top.shape_closed_link_n_of_green
+Development.WeilBound.ThetaLifts.Reductions.MetaplecticDerivatives.ContinuousPair:150  TopG
+Formalism.HermitianCurvature.HermitianCurvatureProofs.ContDiffOnInvConjDet:16  TopG

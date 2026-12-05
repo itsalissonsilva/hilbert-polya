@@ -1,0 +1,35 @@
+# Exact declaration names. The actual input to the audit is this file, one name per line.
+# Blocks the post-window analytic detour in the pinned v2.2.0 project and support sources.
+PrincipalSupply.hSup
+PrincipalSupply.absolute_bound
+AlpogeAudit.hSup_of_windows
+AlpogeAudit.global_of_windows
+AlpogeAudit.absolute_global_of_windows
+AlpogeAudit.logDeriv_fixed_strip_of_windows
+AlpogeSimplified.ZetaEngine.zeta_zeroFree_of_windows
+AlpogeSimplified.ZetaEngine.rh_of_right
+AlpogeSimplified.ZetaEngine.riemannHypothesis_of_geometric_windows
+AlpogeSimplified.ZetaEngine.riemannZetaZerosOnLine_of_geometric_windows
+AlpogeSimplified.Architecture.riemannHypothesis_of_simplified_alpoge
+AlpogeLiveCutP.closedRH
+AlpogeLiveCutPFCM.closedRH
+AlpogeLiveCutPFCMStick.closedRH
+# Original development: named late zero-exclusion, every-character, and RH theorems.
+UpperTheory.Comparison₂.zeroFreeOn_of_chainTied
+UpperTheory.Comparison₂.zeroFreeOn_of_core
+UpperTheory.Top.zeroFreeAll_of_topG
+UpperTheory.Top.zero_free_all_of_green_v_win
+UpperTheory.Top.every_character_of_green_v_win
+UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin
+UpperTheory.FinalTheorems.everyCharacter_of_row
+UpperTheory.FinalTheorems.everyCharacter
+UpperTheory.FinalTheorems.riemannHypothesis
+UpperTheory.riemannHypothesis_of_everyCharacter
+Formalism.VW.rh_of_right
+riemannHypothesis
+riemannZeta_eq_zero_re
+LFunction_ne_zero_of_half_lt_re
+LFunction_eq_zero_re
+LFunction_eq_zero_re_of_isPrimitive
+# Lean's explicit placeholder is always disqualifying.
+sorryAx

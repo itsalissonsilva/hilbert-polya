@@ -1,0 +1,605 @@
+Restoring 350374 entries. Manifest fb3609ad73a17102e6e3e2346c5358a9c0957bcf5945442a7e5ffaa00c441ff5. Native backing \var\tmp\hilbert-polya-40e56-objects-v1
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0000.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 1061793.21 Kbytes (1036.91 Mbytes)
+	36.30% of uncompressed filesystem size (2924671.19 Kbytes)
+Inode table size 51867 bytes (50.65 Kbytes)
+	35.90% of uncompressed inode table size (144467 bytes)
+Directory table size 72666 bytes (70.96 Kbytes)
+	46.48% of uncompressed directory table size (156336 bytes)
+Number of duplicate files found 0
+Number of inodes 4314
+Number of files 4096
+Number of fragments 1775
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 218
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 0: 8192/350374 source members verified, 4096 objects, 1087279104 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0001.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 1015946.63 Kbytes (992.14 Mbytes)
+	36.36% of uncompressed filesystem size (2794498.69 Kbytes)
+Inode table size 50065 bytes (48.89 Kbytes)
+	36.06% of uncompressed inode table size (138849 bytes)
+Directory table size 78140 bytes (76.31 Kbytes)
+	42.14% of uncompressed directory table size (185451 bytes)
+Number of duplicate files found 0
+Number of inodes 4134
+Number of files 4096
+Number of fragments 1700
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 38
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 1: 16384/350374 source members verified, 4096 objects, 1040330752 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0002.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 769640.62 Kbytes (751.60 Mbytes)
+	36.37% of uncompressed filesystem size (2116229.85 Kbytes)
+Inode table size 46812 bytes (45.71 Kbytes)
+	34.23% of uncompressed inode table size (136773 bytes)
+Directory table size 75843 bytes (74.07 Kbytes)
+	34.84% of uncompressed directory table size (217707 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1358
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 2: 24576/350374 source members verified, 4096 objects, 788115456 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0003.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 665192.20 Kbytes (649.60 Mbytes)
+	36.44% of uncompressed filesystem size (1825255.70 Kbytes)
+Inode table size 45730 bytes (44.66 Kbytes)
+	33.67% of uncompressed inode table size (135837 bytes)
+Directory table size 74334 bytes (72.59 Kbytes)
+	35.54% of uncompressed directory table size (209185 bytes)
+Number of duplicate files found 0
+Number of inodes 4103
+Number of files 4096
+Number of fragments 1304
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 7
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 3: 32768/350374 source members verified, 4096 objects, 681160704 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0004.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 646336.70 Kbytes (631.19 Mbytes)
+	36.44% of uncompressed filesystem size (1773598.30 Kbytes)
+Inode table size 44990 bytes (43.94 Kbytes)
+	33.18% of uncompressed inode table size (135582 bytes)
+Directory table size 71733 bytes (70.05 Kbytes)
+	35.50% of uncompressed directory table size (202042 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1250
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 4: 40960/350374 source members verified, 4096 objects, 661852160 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0005.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 562286.16 Kbytes (549.11 Mbytes)
+	36.49% of uncompressed filesystem size (1540894.91 Kbytes)
+Inode table size 43876 bytes (42.85 Kbytes)
+	32.51% of uncompressed inode table size (134963 bytes)
+Directory table size 74291 bytes (72.55 Kbytes)
+	34.83% of uncompressed directory table size (213312 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1230
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 5: 49152/350374 source members verified, 4096 objects, 575782912 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0006.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 584723.29 Kbytes (571.02 Mbytes)
+	36.46% of uncompressed filesystem size (1603789.48 Kbytes)
+Inode table size 44355 bytes (43.32 Kbytes)
+	32.82% of uncompressed inode table size (135144 bytes)
+Directory table size 75344 bytes (73.58 Kbytes)
+	33.62% of uncompressed directory table size (224100 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1250
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 6: 57344/350374 source members verified, 4096 objects, 598757376 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0007.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 558323.21 Kbytes (545.24 Mbytes)
+	36.50% of uncompressed filesystem size (1529790.96 Kbytes)
+Inode table size 44185 bytes (43.15 Kbytes)
+	32.74% of uncompressed inode table size (134969 bytes)
+Directory table size 74436 bytes (72.69 Kbytes)
+	34.43% of uncompressed directory table size (216205 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1188
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 7: 65536/350374 source members verified, 4096 objects, 571723776 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0008.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 541128.63 Kbytes (528.45 Mbytes)
+	36.49% of uncompressed filesystem size (1482809.83 Kbytes)
+Inode table size 43810 bytes (42.78 Kbytes)
+	32.50% of uncompressed inode table size (134812 bytes)
+Directory table size 72710 bytes (71.01 Kbytes)
+	35.10% of uncompressed directory table size (207169 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1170
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 8: 73728/350374 source members verified, 4096 objects, 554119168 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0009.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 541372.97 Kbytes (528.68 Mbytes)
+	36.46% of uncompressed filesystem size (1484653.09 Kbytes)
+Inode table size 43885 bytes (42.86 Kbytes)
+	32.55% of uncompressed inode table size (134810 bytes)
+Directory table size 73807 bytes (72.08 Kbytes)
+	36.23% of uncompressed directory table size (203741 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1159
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 9: 81920/350374 source members verified, 4096 objects, 554369024 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0010.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 543534.77 Kbytes (530.80 Mbytes)
+	36.51% of uncompressed filesystem size (1488793.65 Kbytes)
+Inode table size 43864 bytes (42.84 Kbytes)
+	32.56% of uncompressed inode table size (134712 bytes)
+Directory table size 73202 bytes (71.49 Kbytes)
+	36.43% of uncompressed directory table size (200937 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1172
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 10: 90112/350374 source members verified, 4096 objects, 556580864 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0011.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 551469.81 Kbytes (538.54 Mbytes)
+	36.46% of uncompressed filesystem size (1512484.54 Kbytes)
+Inode table size 43796 bytes (42.77 Kbytes)
+	32.46% of uncompressed inode table size (134914 bytes)
+Directory table size 73077 bytes (71.36 Kbytes)
+	35.80% of uncompressed directory table size (204135 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1169
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 11: 98304/350374 source members verified, 4096 objects, 564707328 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0012.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 599192.75 Kbytes (585.15 Mbytes)
+	36.45% of uncompressed filesystem size (1643781.57 Kbytes)
+Inode table size 45052 bytes (44.00 Kbytes)
+	33.25% of uncompressed inode table size (135499 bytes)
+Directory table size 72331 bytes (70.64 Kbytes)
+	34.89% of uncompressed directory table size (207310 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1174
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 12: 106496/350374 source members verified, 4096 objects, 613576704 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0013.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 643261.39 Kbytes (628.18 Mbytes)
+	36.42% of uncompressed filesystem size (1766322.98 Kbytes)
+Inode table size 45288 bytes (44.23 Kbytes)
+	33.39% of uncompressed inode table size (135625 bytes)
+Directory table size 73744 bytes (72.02 Kbytes)
+	35.23% of uncompressed directory table size (209292 bytes)
+Number of duplicate files found 0
+Number of inodes 4102
+Number of files 4096
+Number of fragments 1280
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 6
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 13: 114688/350374 source members verified, 4096 objects, 658702336 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0014.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 746548.88 Kbytes (729.05 Mbytes)
+	36.43% of uncompressed filesystem size (2049477.34 Kbytes)
+Inode table size 46749 bytes (45.65 Kbytes)
+	34.29% of uncompressed inode table size (136327 bytes)
+Directory table size 77307 bytes (75.50 Kbytes)
+	36.62% of uncompressed directory table size (211124 bytes)
+Number of duplicate files found 0
+Number of inodes 4103
+Number of files 4096
+Number of fragments 1400
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 7
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 14: 122880/350374 source members verified, 4096 objects, 764469248 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0015.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 673032.29 Kbytes (657.26 Mbytes)
+	36.56% of uncompressed filesystem size (1840719.24 Kbytes)
+Inode table size 45455 bytes (44.39 Kbytes)
+	33.51% of uncompressed inode table size (135630 bytes)
+Directory table size 78150 bytes (76.32 Kbytes)
+	38.34% of uncompressed directory table size (203816 bytes)
+Number of duplicate files found 0
+Number of inodes 4103
+Number of files 4096
+Number of fragments 1350
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 7
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 15: 131072/350374 source members verified, 4096 objects, 689188864 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0016.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 857801.59 Kbytes (837.70 Mbytes)
+	36.22% of uncompressed filesystem size (2368036.56 Kbytes)
+Inode table size 47794 bytes (46.67 Kbytes)
+	34.72% of uncompressed inode table size (137669 bytes)
+Directory table size 77520 bytes (75.70 Kbytes)
+	37.48% of uncompressed directory table size (206830 bytes)
+Number of duplicate files found 0
+Number of inodes 4105
+Number of files 4096
+Number of fragments 1409
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 9
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 16: 139264/350374 source members verified, 4096 objects, 878391296 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0017.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 754484.28 Kbytes (736.80 Mbytes)
+	36.32% of uncompressed filesystem size (2077065.77 Kbytes)
+Inode table size 46463 bytes (45.37 Kbytes)
+	33.99% of uncompressed inode table size (136709 bytes)
+Directory table size 76964 bytes (75.16 Kbytes)
+	37.07% of uncompressed directory table size (207596 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1321
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 17: 147456/350374 source members verified, 4096 objects, 772595712 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0018.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 904685.71 Kbytes (883.48 Mbytes)
+	36.27% of uncompressed filesystem size (2494442.60 Kbytes)
+Inode table size 47978 bytes (46.85 Kbytes)
+	34.73% of uncompressed inode table size (138131 bytes)
+Directory table size 75708 bytes (73.93 Kbytes)
+	37.01% of uncompressed directory table size (204564 bytes)
+Number of duplicate files found 0
+Number of inodes 4102
+Number of files 4096
+Number of fragments 1379
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 6
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 18: 155648/350374 source members verified, 4096 objects, 926400512 packed bytes
+Parallel mksquashfs: Using 6 processors
+Creating 4.0 filesystem on /var/tmp/hilbert-polya-40e56-objects-v1/part-0019.partial, block size 1048576.
+
+Squashfs 4.0 filesystem, gzip compressed, data block size 1048576
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 953190.70 Kbytes (930.85 Mbytes)
+	36.34% of uncompressed filesystem size (2623056.38 Kbytes)
+Inode table size 48459 bytes (47.32 Kbytes)
+	34.96% of uncompressed inode table size (138607 bytes)
+Directory table size 75459 bytes (73.69 Kbytes)
+	38.13% of uncompressed directory table size (197924 bytes)
+Number of duplicate files found 0
+Number of inodes 4101
+Number of files 4096
+Number of fragments 1380
+Number of symbolic links 0
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 5
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Committed layer 19: 163840/350374 source members verified, 4096 objects, 976068608 packed bytes
+Committed layer 20: 172032/350374 source members verified, 4096 objects, 999505920 packed bytes
+Committed layer 21: 180224/350374 source members verified, 4096 objects, 653516800 packed bytes
+Committed layer 22: 188416/350374 source members verified, 4096 objects, 898097152 packed bytes
+Committed layer 23: 196608/350374 source members verified, 4096 objects, 714792960 packed bytes
+Committed layer 24: 204800/350374 source members verified, 4096 objects, 846516224 packed bytes
+Committed layer 25: 212992/350374 source members verified, 4096 objects, 1087078400 packed bytes
+Committed layer 26: 221184/350374 source members verified, 4096 objects, 1162412032 packed bytes
+Committed layer 27: 229376/350374 source members verified, 4096 objects, 826273792 packed bytes
+Committed layer 28: 237568/350374 source members verified, 4096 objects, 810180608 packed bytes
+Committed layer 29: 245760/350374 source members verified, 4096 objects, 638824448 packed bytes
+Committed layer 30: 253952/350374 source members verified, 4096 objects, 580583424 packed bytes
+Committed layer 31: 262144/350374 source members verified, 4096 objects, 582217728 packed bytes
+Committed layer 32: 270336/350374 source members verified, 4096 objects, 545681408 packed bytes
+Committed layer 33: 278528/350374 source members verified, 4096 objects, 844038144 packed bytes
+Committed layer 34: 286720/350374 source members verified, 4096 objects, 937119744 packed bytes
+Committed layer 35: 294912/350374 source members verified, 4096 objects, 1371811840 packed bytes
+Committed layer 36: 303104/350374 source members verified, 4096 objects, 1200099328 packed bytes
+Committed layer 37: 311296/350374 source members verified, 4096 objects, 759590912 packed bytes
+Committed layer 38: 319488/350374 source members verified, 4096 objects, 1078243328 packed bytes
+Committed layer 39: 327680/350374 source members verified, 4096 objects, 1375408128 packed bytes
+Committed layer 40: 335872/350374 source members verified, 4096 objects, 529911808 packed bytes
+Committed layer 41: 344064/350374 source members verified, 4096 objects, 804470784 packed bytes
+Committed layer 42: 350374/350374 source members verified, 3155 objects, 683323392 packed bytes
+Complete. 175187 objects; archive SHA256 953bab5386a7849527a11960f80a2fab427c49c637d6e94cc75788dd8f40196b

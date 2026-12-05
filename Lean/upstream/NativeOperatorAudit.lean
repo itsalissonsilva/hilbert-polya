@@ -1,0 +1,8 @@
+import HilbertPolya.PrimeDilationFromWindows
+
+#print HilbertPolya.Weil.mixedWeil_explicitFormula
+#print axioms HilbertPolya.Weil.mixedWeil_explicitFormula
+#print HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows
+#print axioms HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows
+#check HilbertPolya.Weil.sample_norm_sq
+#check HilbertPolya.diagonal_eigenvector_single

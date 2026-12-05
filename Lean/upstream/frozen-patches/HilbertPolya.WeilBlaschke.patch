@@ -1,0 +1,11 @@
+--- a/HilbertPolya/WeilBlaschke.lean
++++ b/HilbertPolya/WeilBlaschke.lean
+@@ -30,7 +30,7 @@
+     simpa [B] using (((hasDerivAt_id' z).sub_const w).const_mul (R:ℂ))
+   have hh : logDeriv (canonicalFactor R w) z + 1/(z-w) = -(conj w)/A z := by
+     change logDeriv (fun v => A v / B v) z + _ = _
+-    rw [logDeriv_fun_div z ha hb dA.differentiableAt dB.differentiableAt,
++    rw [logDeriv_div z ha hb dA.differentiableAt dB.differentiableAt,
+       logDeriv_apply, logDeriv_apply, dA.deriv, dB.deriv]
+     dsimp only [B]
+     field_simp [ha, hr, sub_ne_zero.mpr hne]

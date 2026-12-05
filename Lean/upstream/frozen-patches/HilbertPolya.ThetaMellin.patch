@@ -1,0 +1,16 @@
+--- a/HilbertPolya/ThetaMellin.lean
++++ b/HilbertPolya/ThetaMellin.lean
+@@ -8,6 +8,13 @@
+ namespace HilbertPolya.Weil
+ 
+ private abbrev ker := (hurwitzEvenFEPair 0).f_modif
++
++private theorem integral_comp_exp (w : ℝ → ℂ) :
++    (∫ t : ℝ, Real.exp t • w (Real.exp t)) = ∫ x in Ioi (0 : ℝ), w x := by
++  symm
++  rw [← Real.range_exp, ← image_univ]
++  simpa using integral_image_eq_integral_abs_deriv_smul .univ
++    (fun x _ => (Real.hasDerivAt_exp x).hasDerivWithinAt) Real.exp_injective.injOn w
+ 
+ private theorem reflected_kernel {t : ℝ} (ht : t ≠ 0) :
+     (Real.exp (t/2) : ℂ) * ker (Real.exp (2*t)) = 2 * thetaPrimitive |t| := by

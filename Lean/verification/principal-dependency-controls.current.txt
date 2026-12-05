@@ -1,0 +1,55 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'AuditClient.clean' does not depend on any axioms
+'AuditClient.dirty' does not depend on any axioms
+Auditing AuditClient.clean
+REVIEW: AuditClient.clean [value] AuditEndpoints.zeroFreeControl
+CLEAR: exhausted 14 declarations from AuditClient.clean; no listed endpoint reached
+Reachable axioms: []
+Result for AuditClient.clean: 0
+Auditing AuditClient.dirty
+FORBIDDEN: AuditEndpoints.forbidden reached after inspecting 11 declarations
+  [root] AuditClient.dirty
+  [value] AuditEndpoints.viaPrivate
+  [value] _private.AuditEndpoints.0.AuditEndpoints.step
+  [value] AuditEndpoints.forbidden
+Result for AuditClient.dirty: 2
+Auditing AuditClient.hidden
+FORBIDDEN: AuditEndpoints.forbidden reached after inspecting 2 declarations
+  [root] AuditClient.hidden
+  [value] AuditEndpoints.forbidden
+Result for AuditClient.hidden: 2
+Auditing AuditClient.typeOnly
+FORBIDDEN: AuditEndpoints.forbidden reached after inspecting 4 declarations
+  [root] AuditClient.typeOnly
+  [type] AuditEndpoints.forbidden
+Result for AuditClient.typeOnly: 2
+Auditing AuditClient.absent
+INCOMPLETE: missing root AuditClient.absent
+Result for AuditClient.absent: 3
+Auditing AuditClient.clean
+REVIEW: AuditClient.clean [value] AuditEndpoints.zeroFreeControl
+CLEAR: exhausted 14 declarations from AuditClient.clean; no listed endpoint reached
+Reachable axioms: []
+Result for AuditClient.clean: 0
+Auditing AuditClient.dirty
+FORBIDDEN: AuditEndpoints.forbidden reached after inspecting 11 declarations
+  [root] AuditClient.dirty
+  [value] AuditEndpoints.viaPrivate
+  [value] _private.AuditEndpoints.0.AuditEndpoints.step
+  [value] AuditEndpoints.forbidden
+Result for AuditClient.dirty: 2
+Auditing AuditClient.hidden
+FORBIDDEN: AuditEndpoints.forbidden reached after inspecting 2 declarations
+  [root] AuditClient.hidden
+  [value] AuditEndpoints.forbidden
+Result for AuditClient.hidden: 2
+Auditing AuditClient.typeOnly
+FORBIDDEN: AuditEndpoints.forbidden reached after inspecting 4 declarations
+  [root] AuditClient.typeOnly
+  [type] AuditEndpoints.forbidden
+Result for AuditClient.typeOnly: 2
+Auditing AuditClient.absent
+INCOMPLETE: missing root AuditClient.absent
+Result for AuditClient.absent: 3
+PASS: in-module audit also sees the private, opaque, and type-only edges.
+PASS: independent proof, direct/transitive/opaque/type dependency, missing root.

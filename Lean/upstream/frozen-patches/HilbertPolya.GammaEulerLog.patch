@@ -1,0 +1,23 @@
+--- a/HilbertPolya/GammaEulerLog.lean
++++ b/HilbertPolya/GammaEulerLog.lean
+@@ -33,14 +33,17 @@
+   have hn' : (n : ℂ) ≠ 0 := by exact_mod_cast hn
+   have hfac : (n.factorial : ℂ) ≠ 0 := by exact_mod_cast Nat.factorial_ne_zero n
+   have hpow := (hasStrictDerivAt_const_cpow (x := (n:ℂ)) (y := s) (.inl hn')).hasDerivAt.differentiableAt
++  have hlog : logDeriv (fun u : ℂ => (n : ℂ) ^ u) s = Complex.log n := by
++    rw [logDeriv_apply, (hasStrictDerivAt_const_cpow (x := (n:ℂ)) (y := s) (.inl hn')).hasDerivAt.deriv]
++    exact mul_div_cancel_left₀ _ (Complex.cpow_ne_zero_iff.mpr (.inl hn'))
+   have h num := @shifted_ne s hs num
+   unfold GammaSeq
+-  rw [logDeriv_fun_div (f := fun u : ℂ => (n:ℂ)^u*(n.factorial:ℂ))
++  rw [logDeriv_div (f := fun u : ℂ => (n:ℂ)^u*(n.factorial:ℂ))
+       (g := fun u : ℂ => ∏ k ∈ Finset.range (n+1), (u+(k:ℂ))) s
+       (mul_ne_zero (Complex.cpow_ne_zero_iff.mpr (.inl hn')) hfac) (prod_ne hs n)
+       (hpow.mul_const _) (prod_diff n s),
+-    logDeriv_mul_const _ _ hfac,Complex.logDeriv_const_cpow hn',
+-    logDeriv_fun_prod (s := Finset.range (n+1)) (x := s) (f := fun (k : ℕ) (u : ℂ) => u+(k:ℂ)) (fun k _ => h k)
++    logDeriv_mul_const _ _ hfac, hlog,
++    logDeriv_prod (s := Finset.range (n+1)) (x := s) (f := fun (k : ℕ) (u : ℂ) => u+(k:ℂ)) (fun k _ => h k)
+       (fun k _ => differentiableAt_id.add_const (k:ℂ))]
+   congr 1
+   · simpa using (Complex.natCast_log n).symm

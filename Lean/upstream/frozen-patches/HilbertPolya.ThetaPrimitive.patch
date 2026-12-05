@@ -1,0 +1,19 @@
+--- a/HilbertPolya/ThetaPrimitive.lean
++++ b/HilbertPolya/ThetaPrimitive.lean
+@@ -23,11 +23,11 @@
+   have h := (hasSum_nat_cosKernel₀ 0 (Real.exp_pos (2*t))).mul_left (Real.exp (t/2)/2)
+   simp only [mul_zero, zero_mul, Real.cos_zero, mul_one] at h
+   rw [AddCircle.coe_zero, ← evenKernel_eq_cosKernel_of_zero] at h
+-  convert h using 1
+-  · funext n
+-    ring
+-  · unfold thetaPrimitive
+-    ring
++  have hmul (x : ℝ) : Real.exp (t/2)/2 * (2*x) = Real.exp (t/2)*x := by ring
++  simp_rw [hmul] at h
++  rw [show thetaPrimitive t = Real.exp (t/2)/2 *
++    (evenKernel 0 (Real.exp (2*t)) - 1) by unfold thetaPrimitive; ring]
++  exact h
+ 
+ theorem thetaPrimitive_reflect (t : ℝ) :
+     thetaPrimitive (-t) = thetaPrimitive t + Real.sinh (t/2) := by

@@ -1,0 +1,15 @@
+--- a/HilbertPolya/XiDiskLog.lean
++++ b/HilbertPolya/XiDiskLog.lean
+@@ -35,10 +35,10 @@
+       differentiable_fixedCenterXi.continuous.continuousAt.eventually_ne hfn] with t ht hft
+     exact fixedCenterXi_disk_product_at hR D hbd (ball_subset_closedBall ht) hft
+   have hlog := (logDeriv_congr_nhds heq).self_of_nhds
+-  rw [logDeriv_fun_mul (f := P) (g := fixedCenterXi) z hp hfn hdp (differentiable_fixedCenterXi z)] at hlog
++  rw [logDeriv_mul (f := P) (g := fixedCenterXi) z hp hfn hdp (differentiable_fixedCenterXi z)] at hlog
+   have hprod : logDeriv P z = ∑ w ∈ S, (analyticOrderNatAt centeredXi w : ℂ) *
+       logDeriv (canonicalFactor R (w-1/2)) z := by
+-    rw [show P = (fun t => ∏ w ∈ S, F w t) from rfl,logDeriv_fun_prod (s := S) (f := F) hf hd]
++    rw [show P = (fun t => ∏ w ∈ S, F w t) from rfl,logDeriv_prod (s := S) (f := F) hf hd]
+     apply Finset.sum_congr rfl
+     intro w hw
+     exact logDeriv_fun_pow (hdf w hw) _

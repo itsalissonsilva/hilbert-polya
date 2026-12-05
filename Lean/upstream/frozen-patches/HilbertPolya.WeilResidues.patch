@@ -1,0 +1,13 @@
+--- a/HilbertPolya/WeilResidues.lean
++++ b/HilbertPolya/WeilResidues.lean
+@@ -50,7 +50,9 @@
+   have hp : (l ^ m) z ≠ 0 := pow_ne_zero m hzw'
+   have hd : DifferentiableAt ℂ (l ^ m) z :=
+     ((differentiableAt_id.sub_const w).pow m)
+-  rw [h, logDeriv_mul z hp hgz hd hz.differentiableAt]
++  rw [h]
++  change logDeriv (fun t => (l ^ m) t * g t) z = _
++  rw [logDeriv_mul z hp hgz hd hz.differentiableAt]
+   change logDeriv (l · ^ m) z + _ = _
+   rw [logDeriv_fun_pow (by dsimp [l]; fun_prop)]
+   simp [l, logDeriv_apply, m, div_eq_mul_inv]

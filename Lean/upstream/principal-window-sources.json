@@ -1,0 +1,28 @@
+{
+  "commit": "ac1a412d78ef04ca964e69f3f355bfdbbbb4e35f",
+  "modules": {
+    "AlpogeSimplified.ArchitectureSimplified": "493a590759a327013d5724e4a71b3bd2f0ab46c2",
+    "AlpogeSimplified.CoreGeometricLemmas": "64c704c43ce81fe15d7698a765cee22d1fac1840",
+    "AlpogeSimplified.Footnote7NoBehrend": "420d6057386c9bd26407ec52b80884867df536b1",
+    "AlpogeSimplified.ZetaAnalyticEngine": "a83ed61dedf38258da626d215f7d0b98ce15b0f9",
+    "AlpogeSimplified.ZetaCharacterCollapse": "1606a2f5e11961356b1f00d7b4786eaf5fb2bb1c",
+    "ArchiveFixedStripLog": "b2ff710ec4101384aca746af8f4eec4e6f604744",
+    "ArchivePrincipal": "06c57a8e7b3f1991c21f43cfd0cb6c54ee66a4e6",
+    "ContourUpgrade": "8a2e411a08fdf4fd58034ef1154e801a9e2ee3a6",
+    "PrincipalCountWindow": "e52398f23efe06c511402e4d941b20a52916910a",
+    "PrincipalCounts": "c2df2b390d97ea0fa0619904c23523131861ebe3",
+    "PrincipalDataII": "1e2e4c2616461f6ea271eee46082e47f37244c1f",
+    "PrincipalDirect": "40b332a7627132536f9d5facbc9035cf1a6092b1",
+    "PrincipalField": "a14070e9586ee16f33263b75d6a9b18d4ff0e512",
+    "PrincipalHost": "e274a66161b053ea5ae2b54a434f8cf8c6862064",
+    "PrincipalLog": "d17aef46a4ed6a8b71385d4d20fb98003f6918d1",
+    "PrincipalSelmer": "b2c0bd9a60bc78202ce15a3e7d16b18a173552c0",
+    "PrincipalSp4II": "ecb6f2655e5f3df0485e3824705c37b3c3a3e43d",
+    "PrincipalSupply": "ec6eb46fc63d76173e521c102dbeee6ea905cd80",
+    "PrincipalVWinIII": "2f3c89037bf063b9b45786e247ceab244ff3e5fc",
+    "Reduction": "b24143f28b392e789289a4d5c1327b9337497dd9",
+    "SupplyCriterion": "6b27267271094e763e9527b029a00dafffade3f8",
+    "WindowToSupply": "cff21796d651a447ffb7dcb71b93fd8acd1c3351",
+    "WindowTransport": "c82f40a7002bf82930738ea132947590c347ac0c"
+  }
+}
