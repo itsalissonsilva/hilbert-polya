@@ -1,0 +1,27 @@
+**/.lake/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Publish build evidence and source provenance. Keep machine telemetry local.
+/Lean/verification/*
+!/Lean/verification/build.txt
+!/Lean/verification/audit.txt
+!/Lean/verification/frozen-operator-verified.txt
+!/Lean/verification/frozen-operator-audit.txt
+!/Lean/verification/frozen-archive-image.txt
+!/Lean/verification/frozen-archive-layers.txt
+!/Lean/verification/frozen-archive-objects-ready.txt
+!/Lean/verification/native-bridge.txt
+!/Lean/verification/native-supply-attempt.txt
+!/Lean/verification/native-supply-imports.txt
+!/Lean/verification/original-comparison-source.txt
+!/Lean/verification/original-single-pass-sources.txt
+!/Lean/verification/principal-direct-required-import.txt
+!/Lean/verification/principal-dependency-controls.current.txt
+!/Lean/verification/original-direct-fallback/
+/Lean/verification/original-direct-fallback/*
+!/Lean/verification/original-direct-fallback/20261204T175845872614Z/
+/Lean/verification/original-direct-fallback/20261204T175845872614Z/*
+!/Lean/verification/original-direct-fallback/20261204T175845872614Z/lean-output.txt

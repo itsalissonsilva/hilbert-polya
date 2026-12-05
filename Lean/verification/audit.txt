@@ -1,0 +1,315 @@
+HilbertPolya.Weil.hilbertPolya_of_windowTransfer : ∀
+  (hint :
+    ∀ (f g : ↥HilbertPolya.Weil.tests), MeasureTheory.Integrable (HilbertPolya.Weil.archTerm f g) MeasureTheory.volume)
+  (hwin : HilbertPolya.Weil.WindowTransfer) (hef : HilbertPolya.Weil.MixedExplicitFormula),
+  IsSelfAdjoint HilbertPolya.Weil.generator ∧
+    {z | HilbertPolya.IsNontrivialZetaZero z} =
+      (fun z => 1 / 2 + Complex.I * z) '' HilbertPolya.partialSpectrum HilbertPolya.Weil.generator
+HilbertPolya.Weil.hilbertPolya_of_primeCutoff : ∀
+  (hint :
+    ∀ (f g : ↥HilbertPolya.Weil.tests), MeasureTheory.Integrable (HilbertPolya.Weil.archTerm f g) MeasureTheory.volume)
+  (hc : HilbertPolya.Weil.PrimeCutoffTransfer) (hef : HilbertPolya.Weil.MixedExplicitFormula),
+  IsSelfAdjoint HilbertPolya.Weil.generator ∧
+    {z | HilbertPolya.IsNontrivialZetaZero z} =
+      (fun z => 1 / 2 + Complex.I * z) '' HilbertPolya.partialSpectrum HilbertPolya.Weil.generator
+HilbertPolya.Weil.rh_of_windowTransfer : HilbertPolya.Weil.WindowTransfer → RiemannHypothesis
+HilbertPolya.Weil.prime_generator_of_positive (hp : HilbertPolya.Weil.Positive) :
+  IsSelfAdjoint HilbertPolya.Weil.generator
+HilbertPolya.Weil.prime_dilation_spectral_theorem (hc : HilbertPolya.Weil.PrimeCutoffTransfer)
+  (hef : HilbertPolya.Weil.MixedExplicitFormula) :
+  have hw := ⋯;
+  IsSelfAdjoint HilbertPolya.Weil.generator ∧
+    {z | HilbertPolya.IsNontrivialZetaZero z} =
+      (fun z => 1 / 2 + Complex.I * z) '' HilbertPolya.partialSpectrum HilbertPolya.Weil.generator
+HilbertPolya.Weil.prime_dilation_fourier_model (hc : HilbertPolya.Weil.PrimeCutoffTransfer)
+  (hef : HilbertPolya.Weil.MixedExplicitFormula) :
+  have hw := ⋯;
+  ∃ e,
+    (∀ (f : HilbertPolya.Weil.TestVector) (γ : ↑HilbertPolya.lineOrdinates),
+        ↑(e (HilbertPolya.FormCompletion.embed f)) γ = HilbertPolya.Weil.sample (HilbertPolya.Weil.asTest f) γ) ∧
+      ∀ (x y : HilbertPolya.Weil.Space),
+        (x, y) ∈ HilbertPolya.Weil.generator.graph ↔ ∀ (γ : ↑HilbertPolya.lineOrdinates), ↑(e y) γ = ↑↑γ * ↑(e x) γ
+HilbertPolya.Weil.prime_dilation_of_signed_windows
+  (h : ∀ (f : ↥HilbertPolya.Weil.tests), Nonempty (HilbertPolya.Weil.CutoffEstimate.SignedWindowData f))
+  (hef : HilbertPolya.Weil.MixedExplicitFormula) :
+  have hc := ⋯;
+  have hw := ⋯;
+  IsSelfAdjoint HilbertPolya.Weil.generator ∧
+    {z | HilbertPolya.IsNontrivialZetaZero z} =
+      (fun z => 1 / 2 + Complex.I * z) '' HilbertPolya.partialSpectrum HilbertPolya.Weil.generator
+'HilbertPolya.StrongGenerator.isSelfAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.form_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.positive_of_windowTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.rh_of_windowTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.CutoffEstimate.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.normalizedRamp_global_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.hilbertPolya_of_windowTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.hilbertPolya_of_primeCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.prime_dilation_spectral_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.prime_dilation_fourier_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.prime_generator_of_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.prime_dilation_of_signed_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.PrimeJumps.normalizedRamp_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.real_autocorrelation_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.norm_completedZeta₀_le_real_moment {a : ℝ} (ha : 1 / 2 < a) {s : ℂ} (hlo : 1 - a ≤ s.re)
+  (hhi : s.re ≤ a) : ‖completedRiemannZeta₀ s‖ ≤ (completedRiemannZeta₀ ↑a).re
+HilbertPolya.Weil.ramp_disk_zeta₁_ne_zero {s : ℂ} (hs : s ∈ Metric.closedBall 32 HilbertPolya.Weil.momentRate) :
+  riemannZeta₁ s ≠ 0
+HilbertPolya.Weil.rampTransform_eq_logDerivativeRamp {s : ℂ} (hs : 1 < s.re) :
+  HilbertPolya.Weil.rampTransform s = HilbertPolya.Weil.logDerivativeRamp s
+HilbertPolya.Weil.weil_circle_residues (f : ↥HilbertPolya.Weil.tests) (c : ℂ) {R : ℝ} (hR : 0 < R)
+  (hbd : ∀ z ∈ Metric.sphere c R, HilbertPolya.Weil.centeredXi z ≠ 0) :
+  ∮ (z : ℂ) in C(c, R), HilbertPolya.Weil.multiplier (↑f) z * logDeriv HilbertPolya.Weil.centeredXi z =
+    2 * ↑Real.pi * Complex.I *
+      ∑ w ∈ HilbertPolya.Weil.diskRoots c R,
+        ↑(analyticOrderNatAt HilbertPolya.Weil.centeredXi w) * HilbertPolya.Weil.multiplier (↑f) w
+HilbertPolya.Weil.multiplier_strip_rapid (B : ℝ) (n : ℕ) (f : ↥HilbertPolya.Weil.tests) :
+  ∃ C, 0 ≤ C ∧ ∀ (z : ℂ), |z.re| ≤ B → ‖z‖ ^ n * ‖HilbertPolya.Weil.multiplier (↑f) z‖ ≤ C
+'HilbertPolya.Weil.ramp_disk_zeta₁_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.rampTransform_eq_logDerivativeRamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.weil_circle_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilbertPolya.Weil.multiplier_strip_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.signedRampMoment_uniform_arithmetic : ∃ C, ∀ (j : ℕ), |HilbertPolya.Weil.signedRampMoment j| ≤ C
+'HilbertPolya.Weil.signedRampMoment_uniform_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.thetaPrimitive_second {t : ℝ} (ht : 0 < t) :
+  HasDerivAt (deriv HilbertPolya.Weil.thetaPrimitive)
+    (HilbertPolya.Weil.CutoffEstimate.theta t + HilbertPolya.Weil.thetaPrimitive t / 4) t
+HilbertPolya.Weil.completedZeta₀_eq_thetaPrimitive (s : ℂ) :
+  completedRiemannZeta₀ s = 2 * ∫ (t : ℝ), Complex.exp (↑t * (s - 1 / 2)) * ↑(HilbertPolya.Weil.thetaPrimitive |t|)
+'HilbertPolya.Weil.completedZeta₀_eq_thetaPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.weil_mixed_circle_residues (f g : ↥HilbertPolya.Weil.tests) (c : ℂ) {R : ℝ} (hR : 0 < R)
+  (hbd : ∀ z ∈ Metric.sphere c R, HilbertPolya.Weil.centeredXi z ≠ 0) :
+  ∮ (z : ℂ) in C(c, R), HilbertPolya.Weil.mixedMultiplier (↑f) (↑g) z * logDeriv HilbertPolya.Weil.centeredXi z =
+    2 * ↑Real.pi * Complex.I *
+      ∑ w ∈ HilbertPolya.Weil.diskRoots c R,
+        ↑(analyticOrderNatAt HilbertPolya.Weil.centeredXi w) * HilbertPolya.Weil.mixedMultiplier (↑f) (↑g) w
+'HilbertPolya.Weil.weil_mixed_circle_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.arithmetic_local_mass_windows (hw : HilbertPolya.Weil.SparsePrimeWindows) {ε B : ℝ} (hε : 0 < ε)
+  (hB : 0 ≤ B) :
+  ∃ C ≥ 0,
+    ∀ (Y₀ : ℝ),
+      ∃ Y ≥ Y₀,
+        ∀ T ∈ Set.Icc (6 / 5 * Y) (61 / 50 * Y),
+          ∫ (t : ℝ) in Set.Icc (T - B) (T + B), |HilbertPolya.Weil.normalizedRamp t| ≤ C * Real.exp (ε * T)
+'HilbertPolya.Weil.arithmetic_local_mass_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.CutoffEstimate.laplace_autocorrelation_primeJumpHalf (f : ↥HilbertPolya.Weil.tests) {z : ℂ}
+  (hz : 1 / 2 < z.re) :
+  MeasureTheory.Integrable
+      (fun t =>
+        HilbertPolya.Weil.CutoffEstimate.primeJumpHalf (fun u => ↑(HilbertPolya.Weil.correlation (↑f) (↑f) u).re) t *
+          Complex.exp (-z * ↑t))
+      MeasureTheory.volume ∧
+    HilbertPolya.Weil.laplace
+        (HilbertPolya.Weil.CutoffEstimate.primeJumpHalf fun u => ↑(HilbertPolya.Weil.correlation (↑f) (↑f) u).re) z =
+      deriv riemannZeta (z + 1 / 2) / riemannZeta (z + 1 / 2) * HilbertPolya.Weil.multiplier (↑f) z
+'HilbertPolya.Weil.CutoffEstimate.laplace_autocorrelation_primeJumpHalf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HilbertPolya.Weil.CutoffEstimate.signedWindowData_of_one_sided_density (f : ↥HilbertPolya.Weil.tests)
+  (hθ : HilbertPolya.Weil.CutoffEstimate.thetaTransform = HilbertPolya.Weil.centeredXi) (a : HilbertPolya.Weil.Signal)
+  (hc : HasCompactSupport (HilbertPolya.Weil.CutoffEstimate.positivePart f - a))
+  (hi : ∀ (z : ℂ), 1 < z.re → MeasureTheory.Integrable (HilbertPolya.Weil.CutoffEstimate.damp a z) MeasureTheory.volume)
+  (ha :
+    ∀ (z : ℂ),
+      1 < z.re →
+        HilbertPolya.Weil.centeredXi z * HilbertPolya.Weil.laplace a z =
+          HilbertPolya.Weil.multiplier (↑f) z * deriv HilbertPolya.Weil.centeredXi z)
+  (hs : ∀ (u : ℝ), ↑(HilbertPolya.Weil.primeCorrelation f u) = a u + a (-u))
+  (hw :
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∃ P U,
+          (∀ (n : ℕ), 0 ≤ U n) ∧
+            Filter.Tendsto U Filter.atTop Filter.atTop ∧
+              ∀ (n : ℕ),
+                ∀ u ∈ Set.Icc (120 / 121 * U n) (122 / 121 * U n),
+                  |HilbertPolya.Weil.primeCorrelation f u| ≤ P * Real.exp (ε * u)) :
+  Nonempty (HilbertPolya.Weil.CutoffEstimate.SignedWindowData f)
+'HilbertPolya.Weil.CutoffEstimate.signedWindowData_of_one_sided_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HilbertPolya.Weil.xi_disk_count_quadratic :
+  ∃ C, 0 ≤ C ∧ ∀ (n : ℕ), 0 < n → ↑(HilbertPolya.Weil.xiDiskCount ↑n) ≤ C * (↑n + 1) ^ 2
+HilbertPolya.Weil.summable_weil_residue_norm (f : ↥HilbertPolya.Weil.tests) :
+  Summable fun w => ↑(analyticOrderNatAt HilbertPolya.Weil.centeredXi ↑w) * ‖HilbertPolya.Weil.multiplier ↑f ↑w‖
+HilbertPolya.Weil.summable_weil_residue_re (f : ↥HilbertPolya.Weil.tests) :
+  Summable fun w => ↑(analyticOrderNatAt HilbertPolya.Weil.centeredXi ↑w) * (HilbertPolya.Weil.multiplier ↑f ↑w).re
+'HilbertPolya.Weil.summable_weil_residue_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.actual_primeCorrelation_windows (hw : HilbertPolya.Weil.SparsePrimeWindows)
+  (f : ↥HilbertPolya.Weil.tests) (ε : ℝ) (hε : 0 < ε) :
+  ∃ C U,
+    (∀ (n : ℕ), 0 ≤ U n) ∧
+      Filter.Tendsto U Filter.atTop Filter.atTop ∧
+        ∀ (n : ℕ),
+          ∀ u ∈ Set.Icc (120 / 121 * U n) (122 / 121 * U n),
+            |HilbertPolya.Weil.primeCorrelation f u| ≤ C * Real.exp (ε * u)
+'HilbertPolya.Weil.actual_primeCorrelation_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.thetaTransform_eq_centeredXi :
+  HilbertPolya.Weil.CutoffEstimate.thetaTransform = HilbertPolya.Weil.centeredXi
+'HilbertPolya.Weil.thetaTransform_eq_centeredXi' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.CutoffEstimate.causalPole_reflection (f : ↥HilbertPolya.Weil.tests) (a : ℝ) (ha : a ^ 2 = 1 / 4)
+  (t : ℝ) :
+  HilbertPolya.Weil.CutoffEstimate.causalPole f a t + HilbertPolya.Weil.CutoffEstimate.causalPole f (-a) (-t) = 0
+HilbertPolya.Weil.CutoffEstimate.causalPole_transform (f : ↥HilbertPolya.Weil.tests) (a : ℝ) (z : ℂ)
+  (hz : 0 < a + z.re) :
+  MeasureTheory.Integrable
+      (HilbertPolya.Weil.CutoffEstimate.damp (fun t => ↑(HilbertPolya.Weil.CutoffEstimate.causalPole f a t)) z)
+      MeasureTheory.volume ∧
+    HilbertPolya.Weil.laplace (fun t => ↑(HilbertPolya.Weil.CutoffEstimate.causalPole f a t)) z =
+      HilbertPolya.Weil.multiplier (↑f) z / (↑a + z)
+HilbertPolya.Weil.CutoffEstimate.polePair_transform (f : ↥HilbertPolya.Weil.tests) (z : ℂ) (hz : 1 / 2 < z.re) :
+  MeasureTheory.Integrable (HilbertPolya.Weil.CutoffEstimate.damp (HilbertPolya.Weil.CutoffEstimate.polePair f) z)
+      MeasureTheory.volume ∧
+    HilbertPolya.Weil.laplace (HilbertPolya.Weil.CutoffEstimate.polePair f) z =
+      HilbertPolya.Weil.multiplier (↑f) z * (1 / (z + 1 / 2) + 1 / (z - 1 / 2))
+HilbertPolya.Weil.xi_good_heights :
+  ∃ C,
+    0 < C ∧
+      ∀ (n : ℕ),
+        ∃ t ∈ Set.Icc (↑n) (↑n + 1),
+          ∀ (w : ℂ), HilbertPolya.Weil.centeredXi w = 0 → 1 / (C * (↑n + 6) ^ 2) ≤ |t - |w.im||
+'HilbertPolya.Weil.xi_good_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.centeredXi_euler_derivative {z : ℂ} (hz : 1 / 2 < z.re) :
+  deriv HilbertPolya.Weil.centeredXi z =
+    HilbertPolya.Weil.centeredXi z *
+      (1 / (z + 1 / 2) + 1 / (z - 1 / 2) + ((1 / 4 + z / 2).digamma - ↑(Real.log Real.pi)) / 2 +
+        deriv riemannZeta (z + 1 / 2) / riemannZeta (z + 1 / 2))
+'HilbertPolya.Weil.centeredXi_euler_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.CutoffEstimate.weil_prime_vertical_angular (f : ↥HilbertPolya.Weil.tests) :
+  (2 * ↑Real.pi)⁻¹ *
+      ∫ (t : ℝ),
+        deriv riemannZeta (1 + ↑t * Complex.I + 1 / 2) / riemannZeta (1 + ↑t * Complex.I + 1 / 2) *
+          HilbertPolya.Weil.multiplier (↑f) (1 + ↑t * Complex.I) =
+    ∑' (n : ℕ),
+      -↑(ArithmeticFunction.vonMangoldt n / √↑n) * ↑(HilbertPolya.Weil.correlation (↑f) (↑f) (-Real.log ↑n)).re
+'HilbertPolya.Weil.CutoffEstimate.weil_prime_vertical_angular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HilbertPolya.Weil.CutoffEstimate.gammaHalf_reflection (hψ : HilbertPolya.Weil.CutoffEstimate.GammaHarmonicLimit)
+  (f : ↥HilbertPolya.Weil.tests) (t : ℝ) :
+  ↑(∫ (ξ : ℝ), HilbertPolya.Weil.archTerm ((HilbertPolya.Weil.translateTest t) f) f ξ).re =
+    HilbertPolya.Weil.CutoffEstimate.gammaHalf f t + HilbertPolya.Weil.CutoffEstimate.gammaHalf f (-t)
+'HilbertPolya.Weil.CutoffEstimate.gammaHalf_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.primeCutoffTransfer_of_gamma_and_windows (hψ : HilbertPolya.Weil.CutoffEstimate.GammaHarmonicLimit)
+  (hw : HilbertPolya.Weil.SparsePrimeWindows) : HilbertPolya.Weil.PrimeCutoffTransfer
+'HilbertPolya.Weil.primeCutoffTransfer_of_gamma_and_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem HilbertPolya.Weil.primeCutoffTransfer_of_sparsePrimeWindows : HilbertPolya.Weil.SparsePrimeWindows →
+  HilbertPolya.Weil.PrimeCutoffTransfer :=
+fun hw => HilbertPolya.Weil.primeCutoffTransfer_of_gamma_and_windows HilbertPolya.Weil.GammaEuler.harmonic_limit hw
+'HilbertPolya.Weil.primeCutoffTransfer_of_sparsePrimeWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.xi_polar_parts_on_good_heights :
+  ∃ C,
+    0 < C ∧
+      ∀ (n : ℕ),
+        ∃ t ∈ Set.Icc (↑n) (↑n + 1),
+          ∀ (R : ℝ) (z : ℂ),
+            |z.im| = t →
+              ‖∑ w ∈ HilbertPolya.Weil.diskRoots (1 / 2) R,
+                    ↑(analyticOrderNatAt HilbertPolya.Weil.centeredXi w) / (z - w)‖ ≤
+                ↑(HilbertPolya.Weil.xiDiskCount R) * (C * (↑n + 6) ^ 2)
+'HilbertPolya.Weil.xi_polar_parts_on_good_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.primeCutoffTransfer_of_windows_and_density (hw : HilbertPolya.Weil.SparsePrimeWindows)
+  (hdensity :
+    ∀ (f : ↥HilbertPolya.Weil.tests),
+      ∃ a,
+        HasCompactSupport (HilbertPolya.Weil.CutoffEstimate.positivePart f - a) ∧
+          (∀ (z : ℂ),
+              1 < z.re → MeasureTheory.Integrable (HilbertPolya.Weil.CutoffEstimate.damp a z) MeasureTheory.volume) ∧
+            (∀ (z : ℂ),
+                1 < z.re →
+                  HilbertPolya.Weil.centeredXi z * HilbertPolya.Weil.laplace a z =
+                    HilbertPolya.Weil.multiplier (↑f) z * deriv HilbertPolya.Weil.centeredXi z) ∧
+              ∀ (u : ℝ), ↑(HilbertPolya.Weil.primeCorrelation f u) = a u + a (-u)) :
+  HilbertPolya.Weil.PrimeCutoffTransfer
+'HilbertPolya.Weil.primeCutoffTransfer_of_windows_and_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HilbertPolya.Weil.xi_good_horizontal_sequence :
+  ∃ C,
+    0 ≤ C ∧
+      ∃ T,
+        Filter.Tendsto T Filter.atTop Filter.atTop ∧
+          (∀ (n : ℕ), 0 < T n) ∧
+            (∀ (n : ℕ), ∀ z ∈ HilbertPolya.Weil.rectFrame (-1) 1 (-T n) (T n), HilbertPolya.Weil.centeredXi z ≠ 0) ∧
+              ∀ (n : ℕ) (z : ℂ), |z.re| ≤ 1 → |z.im| = T n → ‖logDeriv HilbertPolya.Weil.centeredXi z‖ ≤ C * T n ^ 4
+'HilbertPolya.Weil.xi_good_horizontal_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.CutoffEstimate.centeredXi_euler_vertical_identity (f : ↥HilbertPolya.Weil.tests) :
+  (↑Real.pi)⁻¹ *
+      ∫ (t : ℝ),
+        deriv HilbertPolya.Weil.centeredXi (1 + ↑t * Complex.I) / HilbertPolya.Weil.centeredXi (1 + ↑t * Complex.I) *
+          HilbertPolya.Weil.multiplier (↑f) (1 + ↑t * Complex.I) =
+    ↑(HilbertPolya.Weil.form ↑f ↑f).re
+'HilbertPolya.Weil.CutoffEstimate.centeredXi_euler_vertical_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem HilbertPolya.Weil.mixedWeil_explicitFormula : HilbertPolya.Weil.MixedExplicitFormula :=
+Exists.casesOn HilbertPolya.Weil.xi_good_horizontal_sequence fun M h =>
+  And.casesOn h fun hM right =>
+    Exists.casesOn right fun T h =>
+      And.casesOn h fun ht right =>
+        And.casesOn right fun hp right =>
+          And.casesOn right fun hb hL =>
+            HilbertPolya.Weil.mixedExplicitFormula_of_heights T ht hp hb 4 M hM fun n x hx =>
+              hL n (↑x + ↑(T n) * Complex.I)
+                (Eq.mpr
+                  (id
+                    (congrFun'
+                      (congrArg LE.le
+                        (congrArg abs
+                          (Eq.trans
+                            (congrArg (HAdd.hAdd x)
+                              (Eq.trans (Complex.mul_re (↑(T n)) Complex.I)
+                                (Eq.trans (congr (congrArg HSub.hSub (mul_zero (T n))) (mul_one 0)) (sub_self 0))))
+                            (add_zero x))))
+                      1))
+                  (abs_le.mpr hx))
+                (of_eq_true
+                  (Eq.trans
+                    (congrFun'
+                      (congrArg Eq
+                        (Eq.trans
+                          (congrArg abs
+                            (Eq.trans
+                              (congrArg (HAdd.hAdd 0)
+                                (Eq.trans (Complex.mul_im (↑(T n)) Complex.I)
+                                  (Eq.trans (congr (congrArg HAdd.hAdd (mul_one (T n))) (mul_zero 0))
+                                    (add_zero (T n)))))
+                              (zero_add (T n))))
+                          (abs_of_pos (hp n))))
+                      (T n))
+                    (eq_self (T n))))
+'HilbertPolya.Weil.mixedWeil_explicitFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+HilbertPolya.Weil.sample_norm_sq (f : ↥HilbertPolya.Weil.tests) (γ : ↑HilbertPolya.lineOrdinates) :
+  ‖HilbertPolya.Weil.sample f γ‖ ^ 2 = ↑(HilbertPolya.zeroMultiplicity γ) * ‖HilbertPolya.Weil.fourier ↑f ↑γ‖ ^ 2
+HilbertPolya.diagonal_eigenvector_single.{u_1} {ι : Type u_1} [DecidableEq ι] {a : ι → ℝ} (ha : Function.Injective a)
+  (i : ι) {x : ↥(HilbertPolya.HilbertSeq ι)} (hx : HilbertPolya.DiagonalGraph a x (↑(a i) • x)) :
+  x = lp.single 2 i (↑x i)
+theorem HilbertPolya.Weil.prime_dilation_spectral_theorem : ∀ (hc : HilbertPolya.Weil.PrimeCutoffTransfer)
+  (hef : HilbertPolya.Weil.MixedExplicitFormula),
+  have hw := ⋯;
+  IsSelfAdjoint HilbertPolya.Weil.generator ∧
+    {z | HilbertPolya.IsNontrivialZetaZero z} =
+      (fun z => 1 / 2 + Complex.I * z) '' HilbertPolya.partialSpectrum HilbertPolya.Weil.generator :=
+fun hc hef =>
+  HilbertPolya.Weil.hilbertPolya_of_primeCutoff
+    (HilbertPolya.Weil.archIntegrable_of_windowTransfer (HilbertPolya.Weil.windowTransfer_of_primeCutoff hc) hef) hc hef
+theorem HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows : ∀ (hw : HilbertPolya.Weil.SparsePrimeWindows),
+  have transfer := ⋯;
+  IsSelfAdjoint HilbertPolya.Weil.generator ∧
+    {s | HilbertPolya.IsNontrivialZetaZero s} =
+        (fun z => 1 / 2 + Complex.I * z) '' HilbertPolya.partialSpectrum HilbertPolya.Weil.generator ∧
+      ∃ e,
+        (∀ (f : HilbertPolya.Weil.TestVector) (γ : ↑HilbertPolya.lineOrdinates),
+            ↑(e (HilbertPolya.FormCompletion.embed f)) γ = HilbertPolya.Weil.sample (HilbertPolya.Weil.asTest f) γ) ∧
+          ∀ (x y : HilbertPolya.Weil.Space),
+            (x, y) ∈ HilbertPolya.Weil.generator.graph ↔
+              ∀ (γ : ↑HilbertPolya.lineOrdinates), ↑(e y) γ = ↑↑γ * ↑(e x) γ :=
+fun hw =>
+  have hs :=
+    HilbertPolya.Weil.prime_dilation_spectral_theorem (HilbertPolya.Weil.primeCutoffTransfer_of_sparsePrimeWindows hw)
+      HilbertPolya.Weil.mixedWeil_explicitFormula;
+  ⟨hs.left,
+    ⟨hs.right,
+      HilbertPolya.Weil.prime_dilation_fourier_model (HilbertPolya.Weil.primeCutoffTransfer_of_sparsePrimeWindows hw)
+        HilbertPolya.Weil.mixedWeil_explicitFormula⟩⟩
+'HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows' depends on axioms: [propext, Classical.choice, Quot.sound]

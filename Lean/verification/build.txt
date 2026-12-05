@@ -1,0 +1,708 @@
+⚠ [2345/2408] Replayed HilbertPolya.Dilations
+warning: HilbertPolya\Dilations.lean: imports `Mathlib.Analysis.Normed.Lp.lpSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Dilations.lean: imports `Mathlib.Analysis.Complex.RealDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Dilations.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Dilations.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Dilations.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Dilations.lean: imports `Mathlib.Analysis.Calculus.Deriv.Slope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Dilations.lean: imports `Mathlib.Tactic.FunProp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Dilations.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Dilations.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2678/2768] Replayed HilbertPolya.Diagonal
+warning: HilbertPolya\Diagonal.lean: imports `Mathlib.Analysis.InnerProductSpace.l2Space` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Diagonal.lean: imports `Mathlib.Analysis.InnerProductSpace.LinearPMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3222/3273] Replayed HilbertPolya.StrongGenerator
+warning: HilbertPolya\StrongGenerator.lean: imports `Mathlib.Analysis.InnerProductSpace.Calculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\StrongGenerator.lean: imports `Mathlib.Analysis.InnerProductSpace.LinearPMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\StrongGenerator.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\StrongGenerator.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\StrongGenerator.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3250/3312] Replayed HilbertPolya.OrbitIntegral
+warning: HilbertPolya\OrbitIntegral.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\OrbitIntegral.lean: imports `Mathlib.Analysis.Calculus.Deriv.Shift` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/OrbitIntegral.lean:18:8: automatically included section variable(s) unused in theorem `HilbertPolya.orbitIntegral_zero`:
+  [CompleteSpace H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3251/3312] Replayed HilbertPolya.WeakGenerator
+warning: HilbertPolya\WeakGenerator.lean: imports `Mathlib.Analysis.InnerProductSpace.Calculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\WeakGenerator.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\WeakGenerator.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3265/3340] Replayed HilbertPolya.Completion
+warning: HilbertPolya\Completion.lean: imports `Mathlib.Analysis.InnerProductSpace.Completion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Completion.lean: imports `Mathlib.Analysis.Normed.Operator.Extend` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Completion.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3266/3340] Replayed HilbertPolya.Stone
+warning: HilbertPolya\Stone.lean: imports `Mathlib.Analysis.Calculus.Deriv.Slope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3267/3340] Replayed HilbertPolya.Transfer
+warning: HilbertPolya\Transfer.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Transfer.lean: imports `Mathlib.Analysis.Complex.LocallyUniformLimit` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3270/3340] Replayed HilbertPolya.Synthesis
+warning: HilbertPolya\Synthesis.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3289/3358] Replayed HilbertPolya.Weil
+warning: HilbertPolya\Weil.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Weil.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Weil.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Weil.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Weil.lean: imports `Mathlib.Analysis.InnerProductSpace.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Weil.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3290/3358] Replayed HilbertPolya.PrimeWindow
+warning: HilbertPolya\PrimeWindow.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeWindow.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeWindow.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeWindow.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeWindow.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3300/3372] Replayed HilbertPolya.TestFourier
+warning: HilbertPolya\TestFourier.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\TestFourier.lean: imports `Mathlib.Analysis.Calculus.Deriv.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/TestFourier.lean:14:19: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HilbertPolya/TestFourier.lean:14:21: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3301/3372] Replayed HilbertPolya.PrimeMoment
+warning: HilbertPolya\PrimeMoment.lean: imports `Mathlib.Analysis.Complex.Liouville` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeMoment.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeMoment.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3302/3372] Replayed HilbertPolya.PrimeJumps
+warning: HilbertPolya\PrimeJumps.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeJumps.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeJumps.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/PrimeJumps.lean:39:71: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/PrimeJumps.lean:39:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/PrimeJumps.lean:43:77: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/PrimeJumps.lean:43:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3320/3398] Replayed HilbertPolya.FormLaws
+warning: HilbertPolya\FormLaws.lean: imports `Mathlib.Analysis.Normed.Group.Bounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\FormLaws.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3321/3398] Replayed HilbertPolya.PrimeContinuity
+warning: HilbertPolya/PrimeContinuity.lean:74:10: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.norm_exp, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3322/3398] Replayed HilbertPolya.PrimeWitness
+warning: HilbertPolya\PrimeWitness.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.InnerProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeWitness.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3388/3434] Replayed HilbertPolya.Zeta
+warning: HilbertPolya\Zeta.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Zeta.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Zeta.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Zeta.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Zeta.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3389/3434] Replayed HilbertPolya.Resolvent
+warning: HilbertPolya\Resolvent.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Resolvent.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Resolvent.lean: imports `Mathlib.Tactic.Push` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Resolvent.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3390/3434] Replayed HilbertPolya.SpectralTransport
+warning: HilbertPolya\SpectralTransport.lean: imports `Mathlib.Analysis.Calculus.Deriv.Comp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3391/3434] Replayed HilbertPolya.WeilTransfer
+warning: HilbertPolya\WeilTransfer.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3392/3434] Replayed HilbertPolya.Detection
+warning: HilbertPolya\Detection.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Detection.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Detection.lean: imports `Mathlib.Analysis.Calculus.Deriv.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Detection.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\Detection.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3393/3434] Replayed HilbertPolya.ZeroDetection
+warning: HilbertPolya\ZeroDetection.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ZeroDetection.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3394/3434] Replayed HilbertPolya.Samples
+warning: HilbertPolya/Samples.lean:15:16: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sample, mul_pow, Complex.norm_real, Real.norm_eq_abs, abs_of_nonneg (Real.sqrt_nonneg _),
+    Real.sq_sqrt (Nat.cast_nonneg _)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3395/3434] Replayed HilbertPolya.TestDerivative
+warning: HilbertPolya\TestDerivative.lean: imports `Mathlib.Analysis.Calculus.Deriv.Shift` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3398/3434] Replayed HilbertPolya.PrimeCutoff
+warning: HilbertPolya\PrimeCutoff.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3399/3434] Replayed HilbertPolya.ArchIntegrable
+warning: HilbertPolya\ArchIntegrable.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3400/3434] Replayed HilbertPolya.CutoffEstimate
+warning: HilbertPolya\CutoffEstimate.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3401/3434] Replayed HilbertPolya.PoleMoments
+warning: HilbertPolya\PoleMoments.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/PoleMoments.lean:131:54: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/PoleMoments.lean:139:6: Unused tactic linter: `change
+  (correlation f.val f.val v).re * Real.exp (-a * v) =
+    (correlation f.val f.val v * exp (-(a : ℂ) * v)).re` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/PoleMoments.lean:131:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3402/3434] Replayed HilbertPolya.ThetaMoment
+warning: HilbertPolya\ThetaMoment.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaMoment.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaMoment.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaMoment.lean: imports `Mathlib.Analysis.Normed.Group.FunctionSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3403/3434] Replayed HilbertPolya.FiniteCutoff
+warning: HilbertPolya\FiniteCutoff.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\FiniteCutoff.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\FiniteCutoff.lean: imports `Mathlib.MeasureTheory.Function.LocallyIntegrable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3404/3434] Replayed HilbertPolya.EntireTransforms
+warning: HilbertPolya/EntireTransforms.lean:41:8: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [← Complex.exp_conj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3426/3467] Replayed HilbertPolya.Identification
+warning: HilbertPolya/Identification.lean:127:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: HilbertPolya/Identification.lean:128:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3428/3467] Replayed HilbertPolya.PrimeOperator
+warning: HilbertPolya/PrimeOperator.lean:16:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: HilbertPolya/PrimeOperator.lean:17:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: HilbertPolya/PrimeOperator.lean:46:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: HilbertPolya/PrimeOperator.lean:47:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3429/3467] Replayed HilbertPolya.CrossingCriterion
+warning: HilbertPolya\CrossingCriterion.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3662/3792] Replayed HilbertPolya.RampEulerPackets
+warning: HilbertPolya\RampEulerPackets.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RampEulerPackets.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RampEulerPackets.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/RampEulerPackets.lean:97:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/RampEulerPackets.lean:97:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3682/3818] Replayed HilbertPolya.RampTransform
+warning: HilbertPolya\RampTransform.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RampTransform.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RampTransform.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RampTransform.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/RampTransform.lean:104:58: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/RampTransform.lean:104:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3683/3818] Replayed HilbertPolya.RampEulerCenter
+warning: HilbertPolya\RampEulerCenter.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3684/3818] Replayed HilbertPolya.RampContinuation
+warning: HilbertPolya\RampContinuation.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RampContinuation.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RampContinuation.lean: imports `Mathlib.Analysis.Complex.RemovableSingularity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3686/3818] Replayed HilbertPolya.WeilResidues
+warning: HilbertPolya\WeilResidues.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\WeilResidues.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/WeilResidues.lean:90:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: HilbertPolya/WeilResidues.lean:107:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: HilbertPolya/WeilResidues.lean:120:45: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3688/3818] Replayed HilbertPolya.CausalConvolution
+warning: HilbertPolya\CausalConvolution.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3689/3818] Replayed HilbertPolya.CausalTransform
+warning: HilbertPolya\CausalTransform.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3696/3818] Replayed HilbertPolya.WeilPairing
+warning: HilbertPolya/WeilPairing.lean:46:20: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [multiplier, div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3697/3818] Replayed HilbertPolya.CrossingGeometry
+warning: HilbertPolya\CrossingGeometry.lean: imports `Mathlib.Analysis.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/CrossingGeometry.lean:103:79: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/CrossingGeometry.lean:103:83: Unused tactic linter: `grind` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/CrossingGeometry.lean:103:83: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3699/3818] Replayed HilbertPolya.VerticalInversion
+warning: HilbertPolya\VerticalInversion.lean: imports `Mathlib.Analysis.Fourier.Inversion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3700/3818] Replayed HilbertPolya.PrimeJumpTransform
+warning: HilbertPolya\PrimeJumpTransform.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeJumpTransform.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeJumpTransform.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\PrimeJumpTransform.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.SumMeasure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3713/3834] Replayed HilbertPolya.GammaWindow
+warning: HilbertPolya\GammaWindow.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaWindow.lean: imports `Mathlib.Analysis.SpecialFunctions.Stirling` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/GammaWindow.lean:83:42: Variable name `hY` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hY
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3714/3834] Replayed HilbertPolya.GammaLocalization
+warning: HilbertPolya/GammaLocalization.lean:79:27: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_subset
+⚠ [3717/3834] Replayed HilbertPolya.WeilRealMoment
+warning: HilbertPolya\WeilRealMoment.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\WeilRealMoment.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\WeilRealMoment.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\WeilRealMoment.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\WeilRealMoment.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/WeilRealMoment.lean:49:21: This simp argument is unused:
+  Complex.add_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3738/3870] Replayed HilbertPolya.ThetaPrimitive
+warning: HilbertPolya\ThetaPrimitive.lean: imports `Mathlib.NumberTheory.LSeries.HurwitzZetaEven` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaPrimitive.lean: imports `Mathlib.NumberTheory.ModularForms.JacobiTheta.OneVariable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaPrimitive.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaPrimitive.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaPrimitive.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaPrimitive.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/ThetaPrimitive.lean:44:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/ThetaPrimitive.lean:44:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3739/3870] Replayed HilbertPolya.ThetaDifferential
+warning: HilbertPolya\ThetaDifferential.lean: imports `Mathlib.Analysis.Calculus.SmoothSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/ThetaDifferential.lean:24:38: Unused tactic linter: `(funext x; rfl)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/ThetaDifferential.lean:24:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HilbertPolya/ThetaDifferential.lean:28:38: Unused tactic linter: `(funext x; rfl)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/ThetaDifferential.lean:28:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HilbertPolya/ThetaDifferential.lean:32:38: Unused tactic linter: `(funext x; rfl)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/ThetaDifferential.lean:32:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3740/3870] Replayed HilbertPolya.ThetaMellin
+warning: HilbertPolya\ThetaMellin.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaMellin.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaMellin.lean: imports `Mathlib.MeasureTheory.Measure.Haar.NormedSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/ThetaMellin.lean:20:77: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [WeakFEPair.f_modif, hurwitzEvenFEPair, hl, hpos, not_lt.mpr hl.le, thetaPrimitive, Real.sinh_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HilbertPolya/ThetaMellin.lean:22:4: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/ThetaMellin.lean:31:4: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3751/3870] Replayed HilbertPolya.RectangularCauchy
+warning: HilbertPolya\RectangularCauchy.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RectangularCauchy.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RectangularCauchy.lean: imports `Mathlib.Analysis.Complex.RemovableSingularity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/RectangularCauchy.lean:34:4: Unused tactic linter: `change v * (P t)⁻¹ = (k * P t)⁻¹ * (k * v)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3752/3870] Replayed HilbertPolya.LaggedPrimeTest
+warning: HilbertPolya\LaggedPrimeTest.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\LaggedPrimeTest.lean: imports `Mathlib.Analysis.Calculus.Deriv.Shift` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\LaggedPrimeTest.lean: imports `Mathlib.Analysis.Calculus.Deriv.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3753/3870] Replayed HilbertPolya.ThetaIdentification
+warning: HilbertPolya\ThetaIdentification.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/ThetaIdentification.lean:17:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: HilbertPolya/ThetaIdentification.lean:55:40: Unused tactic linter: `(funext x; rfl)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/ThetaIdentification.lean:55:51: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3755/3870] Replayed HilbertPolya.GammaResolvent
+warning: HilbertPolya\GammaResolvent.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaResolvent.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaResolvent.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/GammaResolvent.lean:168:2: Unused tactic linter: `change
+  ((_ - ∑ n ∈ Finset.range (N + 1), 1 / (1 / 4 + z / 2 + (n : ℂ))) -
+        (_ - ∑ n ∈ Finset.range (N + 1), 1 / ((1 : ℂ) / 4 + n))) /
+      2 =
+    _` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3757/3870] Replayed HilbertPolya.XiLogDerivative
+warning: HilbertPolya\XiLogDerivative.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\XiLogDerivative.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/XiLogDerivative.lean:24:43: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:31:45: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:24:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiLogDerivative.lean:31:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiLogDerivative.lean:39:28: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:39:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiLogDerivative.lean:53:86: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:54:31: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:62:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:62:45: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:62:49: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:70:21: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:62:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HilbertPolya/XiLogDerivative.lean:53:86: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiLogDerivative.lean:54:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiLogDerivative.lean:62:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiLogDerivative.lean:70:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3759/3870] Replayed HilbertPolya.GammaEulerUniform
+warning: HilbertPolya\GammaEulerUniform.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Beta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaEulerUniform.lean: imports `Mathlib.Analysis.Complex.LocallyUniformLimit` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaEulerUniform.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaEulerUniform.lean: imports `Mathlib.MeasureTheory.Function.SpecialFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaEulerUniform.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaEulerUniform.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3760/3870] Replayed HilbertPolya.GammaEulerLog
+warning: HilbertPolya\GammaEulerLog.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Beta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaEulerLog.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\GammaEulerLog.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/GammaEulerLog.lean:24:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: HilbertPolya/GammaEulerLog.lean:46:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3761/3870] Replayed HilbertPolya.GammaHarmonic
+warning: HilbertPolya\GammaHarmonic.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3762/3870] Replayed HilbertPolya.WeilPrimeVertical
+warning: HilbertPolya\WeilPrimeVertical.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3763/3870] Replayed HilbertPolya.WeilRectangle
+warning: HilbertPolya/WeilRectangle.lean:39:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3764/3870] Replayed HilbertPolya.WeilHorizontal
+warning: HilbertPolya\WeilHorizontal.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/WeilHorizontal.lean:37:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/WeilHorizontal.lean:37:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3782/3889] Replayed HilbertPolya.GammaBoundary
+warning: HilbertPolya/GammaBoundary.lean:203:16: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [p, A, e, ← Complex.exp_conj, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HilbertPolya/GammaBoundary.lean:234:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/GammaBoundary.lean:234:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/GammaBoundary.lean:234:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3802/3891] Replayed HilbertPolya.WeilBlaschke
+warning: HilbertPolya\WeilBlaschke.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\WeilBlaschke.lean: imports `Mathlib.Analysis.Complex.CanonicalDecomposition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/WeilBlaschke.lean:37:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilBlaschke.lean:37:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3821/3891] Replayed HilbertPolya.RegularLogDerivative
+warning: HilbertPolya\RegularLogDerivative.lean: imports `Mathlib.Analysis.Complex.BorelCaratheodory` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RegularLogDerivative.lean: imports `Mathlib.Analysis.Complex.HasPrimitives` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RegularLogDerivative.lean: imports `Mathlib.Analysis.Complex.Liouville` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RegularLogDerivative.lean: imports `Mathlib.Analysis.Complex.CanonicalDecomposition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RegularLogDerivative.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\RegularLogDerivative.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/RegularLogDerivative.lean:36:18: This simp argument is unused:
+  neg_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [F, h₀, Complex.exp_zero, mul_one, Complex.exp_neg] at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HilbertPolya/RegularLogDerivative.lean:36:44: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [F, h₀, neg_zero, Complex.exp_zero, Complex.exp_neg] at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HilbertPolya/RegularLogDerivative.lean:29:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/RegularLogDerivative.lean:29:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3870/3891] Replayed HilbertPolya.ThetaDisk
+warning: HilbertPolya\ThetaDisk.lean: imports `Mathlib.NumberTheory.LSeries.HurwitzZetaValues` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaDisk.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaDisk.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaDisk.lean: imports `Mathlib.Analysis.MeanInequalities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\ThetaDisk.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3872/3891] Replayed HilbertPolya.LocalRampMass
+warning: HilbertPolya/LocalRampMass.lean:68:50: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/LocalRampMass.lean:68:54: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/LocalRampMass.lean:68:54: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3873/3891] Replayed HilbertPolya.WeilZeroCount
+warning: HilbertPolya\WeilZeroCount.lean: imports `Mathlib.Analysis.Complex.JensenFormula` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/WeilZeroCount.lean:28:34: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilZeroCount.lean:28:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3875/3891] Replayed HilbertPolya.WeilAbsoluteConvergence
+warning: HilbertPolya/WeilAbsoluteConvergence.lean:122:27: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilAbsoluteConvergence.lean:122:31: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilAbsoluteConvergence.lean:122:31: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3877/3891] Replayed HilbertPolya.XiRegularLog
+warning: HilbertPolya\XiRegularLog.lean: imports `Mathlib.Order.Interval.Set.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/XiRegularLog.lean:22:55: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HilbertPolya/XiRegularLog.lean:121:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiRegularLog.lean:121:43: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiRegularLog.lean:131:47: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiRegularLog.lean:135:43: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiRegularLog.lean:142:66: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiRegularLog.lean:121:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiRegularLog.lean:121:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiRegularLog.lean:131:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiRegularLog.lean:135:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiRegularLog.lean:142:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3879/3891] Replayed HilbertPolya.XiDiskProduct
+warning: HilbertPolya/XiDiskProduct.lean:23:31: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiDiskProduct.lean:24:99: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiDiskProduct.lean:23:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiDiskProduct.lean:24:99: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/XiDiskProduct.lean:53:102: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/XiDiskProduct.lean:53:102: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3881/3891] Replayed HilbertPolya.WeilGoodHeights
+warning: HilbertPolya\WeilGoodHeights.lean: imports `Mathlib.Data.Fintype.Pigeonhole` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: HilbertPolya/WeilGoodHeights.lean:37:44: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: HilbertPolya/WeilGoodHeights.lean:43:8: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilGoodHeights.lean:43:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/WeilGoodHeights.lean:74:41: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilGoodHeights.lean:74:41: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3885/3891] Replayed HilbertPolya.WeilFullVertical
+warning: HilbertPolya/WeilFullVertical.lean:56:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilFullVertical.lean:56:44: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilFullVertical.lean:57:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilFullVertical.lean:56:44: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HilbertPolya/WeilFullVertical.lean:57:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3886/3891] Replayed HilbertPolya.WeilContour
+warning: HilbertPolya\WeilContour.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya/WeilContour.lean:55:67: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HilbertPolya/WeilContour.lean:55:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HilbertPolya/WeilContour.lean:72:4: Unused tactic linter: `change integrand f _ = -integrand f _` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3887/3891] Replayed HilbertPolya.XiDiskLog
+warning: HilbertPolya\XiDiskLog.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HilbertPolya\XiDiskLog.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3890/3891] Built HilbertPolya (65s)
+Build completed successfully (3891 jobs).
