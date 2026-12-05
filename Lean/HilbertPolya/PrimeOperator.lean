@@ -45,12 +45,6 @@ theorem prime_dilation_fourier_model (hc : PrimeCutoffTransfer) (hef : MixedExpl
   let hw := windowTransfer_of_primeCutoff hc
   letI : FormLaws := formLaws_of_archIntegrable (archIntegrable_of_windowTransfer hw hef)
   letI : Fact Positive := ⟨positive_of_windowTransfer hw hef⟩
-  let s := sampling_of_parseval (fourierParseval_of_windowTransfer hw hef)
-  refine ⟨s.unitary, ?_, ?_⟩
-  · intro f γ
-    rw [s.unitary_embed, s.coordinate]
-  · intro x y
-    exact (generator_graph_in_coordinates _ _ _ s.intertwines x y).trans
-      mem_diagonalOperator_graph
+  exact (sampling_of_parseval (fourierParseval_of_windowTransfer hw hef)).fourier_model
 
 end HilbertPolya.Weil

@@ -3,7 +3,6 @@ import HilbertPolya
 -- Run from the Lean directory with `lake env lean Audit.lean`.
 #check @HilbertPolya.Weil.hilbertPolya_of_windowTransfer
 #check @HilbertPolya.Weil.hilbertPolya_of_primeCutoff
-#check @HilbertPolya.Weil.rh_of_windowTransfer
 #check HilbertPolya.Weil.prime_generator_of_positive
 #check HilbertPolya.Weil.prime_dilation_spectral_theorem
 #check HilbertPolya.Weil.prime_dilation_fourier_model
@@ -11,7 +10,6 @@ import HilbertPolya
 #print axioms HilbertPolya.StrongGenerator.isSelfAdjoint
 #print axioms HilbertPolya.Weil.form_translate
 #print axioms HilbertPolya.Weil.positive_of_windowTransfer
-#print axioms HilbertPolya.Weil.rh_of_windowTransfer
 #print axioms HilbertPolya.Weil.CutoffEstimate.converges
 #print axioms HilbertPolya.Weil.normalizedRamp_global_bound
 #print axioms HilbertPolya.Weil.hilbertPolya_of_windowTransfer
@@ -83,5 +81,16 @@ import HilbertPolya
 #check HilbertPolya.Weil.sample_norm_sq
 #check HilbertPolya.diagonal_eigenvector_single
 #print HilbertPolya.Weil.prime_dilation_spectral_theorem
+
+-- Operator-first source. The positive-form theorem takes its cutoff
+-- from the bounded unitary orbit, and matches each zero individually.
+#check HilbertPolya.Weil.abs_re_form_translate_le_self
+#check HilbertPolya.Weil.primeCorrelationWindows_of_bounded
+#check HilbertPolya.Weil.primeCutoffTransfer_of_bounded_primeCorrelation
+#check HilbertPolya.Weil.Sampling.fourier_model
+#print HilbertPolya.Weil.generator_zero_locations
+#print axioms HilbertPolya.Weil.primeCutoffTransfer_of_bounded_primeCorrelation
+#print HilbertPolya.Weil.prime_dilation_of_positive
+#print axioms HilbertPolya.Weil.prime_dilation_of_positive
 #print HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows
 #print axioms HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows

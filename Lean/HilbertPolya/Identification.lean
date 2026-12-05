@@ -78,6 +78,20 @@ theorem Sampling.intertwines (s : Sampling) (t : ℝ) (x : Space) :
   rw [dilation_embed, s.unitary_embed, s.unitary_embed]
   exact s.shift_map t f
 
+/-- The Fourier sampling isometry carries the whole generator graph
+to the maximal multiplication graph, including its domain. -/
+theorem Sampling.fourier_model (s : Sampling) :
+    ∃ e : Space ≃ₗᵢ[ℂ] HilbertSeq lineOrdinates,
+      (∀ (f : TestVector) (γ : lineOrdinates), e (FormCompletion.embed f) γ = sample (asTest f) γ) ∧
+      (∀ x y : Space, (x, y) ∈ generator.graph ↔
+        ∀ γ : lineOrdinates, e y γ = (γ.val : ℂ) * e x γ) := by
+  refine ⟨s.unitary, ?_, ?_⟩
+  · intro f γ
+    rw [s.unitary_embed, s.coordinate]
+  · intro x y
+    exact (generator_graph_in_coordinates _ _ _ s.intertwines x y).trans
+      mem_diagonalOperator_graph
+
 /-- Identification holds for the strong generator defined in log coordinates. -/
 theorem spectrum_generator (s : Sampling) :
     partialSpectrum generator = Complex.ofReal '' lineOrdinates := by
@@ -102,13 +116,27 @@ theorem generator_on_tests (s : Sampling) (f : TestVector) :
   rw [fourier_differential]
   ring
 
-/-- The spectrum of the completed prime-side generator identifies the full
-complex zero locations under the arithmetic detection theorem. -/
+/-- Match each complex zero to a spectral coordinate using the local
+obstruction for its centered xi root. The reverse inclusion follows
+from the definition of a critical-line ordinate. -/
 theorem generator_zero_locations (s : Sampling) (hwin : WindowTransfer) :
     {z : ℂ | IsNontrivialZetaZero z} =
       (fun z : ℂ => 1 / 2 + Complex.I * z) '' partialSpectrum generator := by
-  rw [spectrum_generator s, Set.image_image,
-    rh_iff_zero_set_eq_line_image.mp (rh_of_windowTransfer hwin)]
+  have locations : {ρ : ℂ | IsNontrivialZetaZero ρ} = pointOnLine '' lineOrdinates := by
+    ext ρ
+    constructor
+    · intro hρ
+      have haxis := centeredXi_root_on_axis hwin (centeredXi_zero_of_zeta_zero hρ)
+      have hre : ρ.re = 1 / 2 := by
+        simpa [Complex.sub_re, sub_eq_zero] using haxis
+      have hpoint : pointOnLine ρ.im = ρ := Complex.ext hre.symm rfl
+      refine ⟨ρ.im, ?_, hpoint⟩
+      change riemannZeta (pointOnLine ρ.im) = 0
+      rw [hpoint]
+      exact hρ.1
+    · rintro ⟨t, ht, rfl⟩
+      exact isNontrivialZetaZero_pointOnLine ht
+  rw [locations, spectrum_generator s, Set.image_image]
   congr 1
   funext t
   apply Complex.ext <;> simp [pointOnLine, Complex.mul_re, Complex.mul_im]

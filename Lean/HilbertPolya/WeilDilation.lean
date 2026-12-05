@@ -63,6 +63,23 @@ theorem dilation_embed (t : ℝ) (f : TestVector) :
     dilation t (FormCompletion.embed f) = FormCompletion.embed (shift t f) :=
   FormCompletion.extend_embed _ _ _
 
+/-- Positivity bounds the real Weil correlation along the entire dilation orbit
+by its value at the origin, including when the test has zero Weil norm. -/
+theorem abs_re_form_translate_le_self [FormLaws] [Fact Positive] (f : tests) (t : ℝ) :
+    |(form (translate t f.val) f.val).re| ≤ (form f.val f.val).re := by
+  let v : TestVector := f
+  let x : Space := FormCompletion.embed v
+  have hpair : inner ℂ (dilation t x) x = form (translate t f.val) f.val := by
+    dsimp only [x]
+    rw [dilation_embed, FormCompletion.inner_embed] <;> rfl
+  calc
+    |(form (translate t f.val) f.val).re| ≤ ‖inner ℂ (dilation t x) x‖ := by
+      rw [hpair]
+      exact Complex.abs_re_le_norm _
+    _ ≤ ‖dilation t x‖ * ‖x‖ := norm_inner_le_norm (𝕜 := ℂ) _ _
+    _ = ‖x‖ ^ 2 := by rw [(dilation t).norm_map, pow_two]
+    _ = (form f.val f.val).re := embed_norm_sq v
+
 theorem dilation_zero (x : Space) : dilation 0 x = x := by
   apply FormCompletion.extend_zero shift translateTest_norm _ x
   intro f
