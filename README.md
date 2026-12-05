@@ -9,9 +9,11 @@ Can the primes be used to construct a self-adjoint dilation operator *D* whose s
 = \lbrace \tfrac{1}{2} + i\gamma \mid \gamma \in \sigma(D) \rbrace .
 ```
 
-**Checked result.** The proof uses the untwisted sparse-window prime estimate from Alpöge’s work. Lean verifies the construction and spectral identification of the prime-side dilation operator from that estimate. Given the prime estimate `SparsePrimeWindows`, Lean constructs *D* from the Weil form, proves self-adjointness, and identifies its spectrum as above. A self-adjoint operator has real spectrum, so the identity places every nontrivial zero on the line with real part ½. An unconditional proof along this route still requires a checked proof of the prime estimate. [Operator theorem](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L21) · [Printed theorem and axioms](Lean/verification/frozen-operator-audit.txt)
+**Checked result.** The proof uses the untwisted sparse-window prime estimate from Alpöge’s work. Lean verifies the construction and spectral identification of the prime-side dilation operator from that estimate. Given the prime estimate `SparsePrimeWindows`, Lean constructs *D* from the Weil form, proves self-adjointness, and identifies its spectrum as above. A self-adjoint operator has real spectrum, so the identity places every nontrivial zero on the line with real part ½. An unconditional proof along this route still requires a checked proof of the prime estimate. [Operator theorem](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L45) · [Printed theorem and axioms](Lean/verification/frozen-operator-audit.txt)
 
-## From prime windows to RH and the dilation operator
+The archived build checked this conditional statement with its earlier proof. The revised source introduces `prime_dilation_of_positive`, which uses the dilation group’s own correlation bound to identify its spectrum. This revision awaits a Lean build. [Revised proof](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L21) · [Archived build](Lean/verification/frozen-operator-verified.txt)
+
+## From prime windows to the dilation spectrum
 
 The classical Hamiltonian **$H(x,p)=xp$** generates dilations. Hamilton’s equations give $\dot x=x$ and $\dot p=-p$, so its flow is $(x,p)\mapsto(e^t x,e^{-t}p)$. On the positive half-line, take units with $\hbar=1$ and write $p=-i\,d/dx$. Symmetric ordering gives the following differential expression on smooth compactly supported functions.
 
@@ -29,7 +31,7 @@ In the logarithmic coordinate $u=\log x$, set $f(u)=(W\psi)(u)=e^{u/2}\psi(e^u)$
 (W V_t\psi)(u)=f(u-t).
 ```
 
-Lean starts in this log coordinate with the translations $T_t f(u)=f(u-t)$. The arithmetic enters through the **Hilbert space** on which those translations act. The prime-side Weil form $Q$ supplies the norm on test vectors. The steps below explain why the prime estimate gives that space a self-adjoint generator and how its spectrum recovers the zeros. [Test space and translations](Lean/HilbertPolya/Weil.lean#L19) · [Generator on tests](Lean/HilbertPolya/Identification.lean#L92)
+Lean starts in this log coordinate with the translations $T_t f(u)=f(u-t)$. The arithmetic enters through the **Hilbert space** on which those translations act. The prime-side Weil form $Q$ supplies the norm on test vectors. The steps below explain why the prime estimate gives that space a self-adjoint generator and how its spectrum recovers the zeros. [Test space and translations](Lean/HilbertPolya/Weil.lean#L19) · [Generator on tests](Lean/HilbertPolya/Identification.lean#L106)
 
 ### 1. Supply the windows
 
@@ -69,75 +71,65 @@ B_f(u)=\mathrm{Re}\,Q(T_u f,f),\qquad
 
 Applying this to a finite complex combination of tests retains its cross terms. [Prime-side form](Lean/HilbertPolya/Weil.lean#L66) · [Local integral bound](Lean/HilbertPolya/LocalRampMass.lean#L81) · [Correlation estimate](Lean/HilbertPolya/PrimeWindowTransfer.lean#L20)
 
-### 3. Pass from correlations to zeros
+### 3. Obtain the sign of the Weil form
 
-Write $X(z)=\xi(1/2+z)$ for the centered xi function and $J_f$ for the transform of the symmetrized test autocorrelation. Form the finite Laplace cutoff $F_{f,T}$ of $B_f$. The theta identity, the gamma and pole terms, and the estimate from step 2 give
+Write $X(z)=\xi(1/2+z)$ and let $J_f$ be the Laplace transform of the symmetrized autocorrelation of $f$. For a finite cutoff $F_{f,T}(z)=\int_0^T e^{-zu}B_f(u)\,du$, the theta identity and the correlation estimates on the windows give a locally uniform limit near each point with positive real part.
 
 ```math
-F_{f,T}(z)=\int_0^T e^{-zu}B_f(u)\,du,\qquad
 X(z)F_{f,T_n}(z)\longrightarrow J_f(z)X'(z)+X(z)E_f(z).
 ```
 
-The convergence is locally uniform on a neighborhood of each point in the right half-plane. The cutoffs $T_n\to\infty$ may depend on the neighborhood, while the entire correction $E_f$ depends only on *f*. At a zero *w* of order *m*, the limit must vanish to order at least *m*. Since $X'$ has order *m* − 1 there, $J_f(w)=0$. Reflection gives the same conclusion in the left half-plane. [Cutoff definition](Lean/HilbertPolya/PrimeCutoff.lean#L12) · [Cutoff theorem](Lean/HilbertPolya/WindowCutoff.lean#L8) · [Vanishing at a zero](Lean/HilbertPolya/WeilTransfer.lean#L70)
-
-### 4. Deduce RH by detecting zeros
-
-At a hypothetical off-axis zero *w*, step 3 forces $J_f(w)=0$ for every test. The detection theorem constructs a test with $J_f(w)\ne0$ at that same point. Thus every zero of centered xi lies on the imaginary axis. Returning to the zeta variable gives
-
-```math
-\rho\text{ a nontrivial zeta zero}
-\quad\Longrightarrow\quad X(\rho-\tfrac12)=0
-\quad\Longrightarrow\quad \mathrm{Re}\,\rho=\tfrac12 .
-```
-
-Lean expresses the last implication as mathlib’s `RiemannHypothesis`. [Detecting tests](Lean/HilbertPolya/Detection.lean#L143) · [RH from window transfer](Lean/HilbertPolya/ZeroDetection.lean#L33)
-
-### 5. Prove positivity of the Weil form
-
-The operator construction also follows from step 3. The mixed explicit formula sums over every distinct zero *w* of *X*, with order $m_w$. The off-axis multipliers vanish by transfer, and the on-axis multipliers have nonnegative real part. Pairing opposite ordinates gives the Fourier norm identity
+Here $E_f$ is entire and the cutoffs may depend on the neighborhood. At a root $w$ of order $m$, the limit vanishes to order at least $m$, whereas $X'$ vanishes to order $m-1$. Thus $J_f(w)=0$. Evenness extends this conclusion to any root off the imaginary axis. For a root on the axis, the real part of $J_f$ is the average of two squared Fourier amplitudes and is nonnegative. The mixed explicit formula now gives
 
 ```math
 \mathrm{Re}\,Q(f,f)
-=\sum_{X(w)=0}m_w\,\mathrm{Re}\,J_f(w)
-=\sum_{\gamma}m_\gamma\,|\widehat f(\gamma)|^2
-\ge 0 .
+=\sum_{X(w)=0}m_w\,\mathrm{Re}\,J_f(w)\ge 0 .
 ```
 
-Here $\gamma$ runs over distinct signed ordinates on the critical line and $m_\gamma$ is the corresponding zero multiplicity. This proves positivity for arbitrary complex tests directly from transfer and the explicit formula. [Mixed explicit formula](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L11) · [Positivity](Lean/HilbertPolya/WeilTransfer.lean#L91) · [Fourier norm](Lean/HilbertPolya/Parseval.lean#L42)
+The sum includes all roots with their orders $m_w$. Taking $f$ to be any finite complex combination retains every mixed term. As Log 57 observes, cancellation for *all* tests is already strong enough to exclude an off-axis root, because one can choose a test that detects it. The operator construction uses the resulting positivity of $Q$. [Cutoff theorem](Lean/HilbertPolya/WindowCutoff.lean#L8) · [Mixed explicit formula](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L11) · [Positivity](Lean/HilbertPolya/WeilTransfer.lean#L91) · [Log 57](research/57_independent_audit_of_log55.md)
 
-### 6. Construct the generator and identify its spectrum
+### 4. Construct the prime-side dilation generator
 
-Write $[f]$ for the class of a test after quotienting by zero Weil norm. Complete in that norm. Translations extend to a strongly continuous unitary group $U_t[f]=[T_t f]$. Stone’s theorem gives its self-adjoint generator *D* with the same sign as the log-coordinate expression for $xp$.
+Give each test $f$ the squared seminorm $\mathrm{Re}\,Q(f,f)$. Quotient by the tests of zero seminorm and complete to obtain the Weil Hilbert space. Translation invariance gives $U_t[f]=[T_t f]$, a unitary group on the completion. Continuity on the dense tests gives strong continuity on the whole space. Stone’s theorem defines the self-adjoint generator $D$ by the strong derivative of this group. Its action on smooth test classes realizes the symmetric quantization of $xp$ in log coordinates.
 
 ```math
-\left.\frac{d}{dt}U_t[f]\right|_{t=0}=-iD[f],
-\qquad D[f]=[-i f'] .
+\left.\frac{d}{dt}U_t v\right|_{t=0}=-iDv
+\quad (v\in\mathrm{Dom}(D)),\qquad
+D[f]=[-i f'] .
 ```
 
-By step 5, the sample map $(S[f])_\gamma=\sqrt{m_\gamma}\,\widehat f(\gamma)$ is an isometry. Its range is dense, so it extends to a unitary map on the completed space. Translation multiplies each sample by a phase; differentiation gives the spectral action
+The prime-side form and translations determine the norm, the group and the generator before the Fourier coordinates are introduced. [Prime-side completion and unitary group](Lean/HilbertPolya/WeilDilation.lean#L46) · [Strong generator](Lean/HilbertPolya/WeilDilation.lean#L101) · [Self-adjointness from positivity](Lean/HilbertPolya/PrimeOperator.lean#L12) · [Action on tests](Lean/HilbertPolya/Identification.lean#L106)
+
+### 5. Bound the correlation of the constructed group
+
+The same $B_f(t)$ that was controlled on sparse windows is now the real part of a matrix coefficient of $U_t$. Cauchy–Schwarz and unitarity give a bound for every real $t$, including when $[f]=0$.
+
+```math
+|B_f(t)|=\bigl|\mathrm{Re}\,\langle U_t[f],[f]\rangle\bigr|
+\le \|U_t[f]\|\,\|[f]\|=\|[f]\|^2=\mathrm{Re}\,Q(f,f).
+```
+
+In particular the one-sided Laplace integral of $B_f$ converges absolutely for $\mathrm{Re}\,z>0$. The global bound supplies every correlation window required by the cutoff theorem. Applying that theorem with the same theta identity gives the transfer used to identify the spectrum of this group. [Orbit bound](Lean/HilbertPolya/WeilDilation.lean#L68) · [Correlation windows from a bounded orbit](Lean/HilbertPolya/ArithmeticCutoff.lean#L64) · [Bounded correlation to cutoff transfer](Lean/HilbertPolya/WindowCutoff.lean#L14)
+
+### 6. Identify the full spectrum and maximal domain
+
+Let $\Gamma$ be the set of distinct signed critical-line ordinates and $m_\gamma$ the order of the corresponding zero. Pairing opposite ordinates in the explicit formula gives Parseval’s identity below. Thus the sample map $S$ is an isometry on test classes.
+
+```math
+\|[f]\|^2=\sum_{\gamma\in\Gamma}m_\gamma\,|\widehat f(\gamma)|^2,
+\qquad (S[f])_\gamma=\sqrt{m_\gamma}\,\widehat f(\gamma).
+```
+
+The range is invariant under every dilation phase, and each ordinate has a test with a nonzero sample there. Averaging those phases isolates the individual coordinate vectors in the closure of the range. The sample map therefore extends to a unitary map onto $\ell^2(\Gamma)$. In these coordinates the entire group and the maximal generator graph are
 
 ```math
 (SU_t v)_\gamma=e^{-it\gamma}(Sv)_\gamma,\qquad
-(SDv)_\gamma=\gamma(Sv)_\gamma\quad (v\in\mathrm{Dom}(D)).
+(SDv)_\gamma=\gamma(Sv)_\gamma,\qquad
+S\,\mathrm{Dom}(D)=
+\left\lbrace a\in\ell^2(\Gamma)\ \middle|\ \sum_{\gamma\in\Gamma}\gamma^2|a_\gamma|^2<\infty\right\rbrace .
 ```
 
-This identifies the spectrum of the prime-side realization of the dilation generator. Step 4 ensures its ordinates account for the **full** nontrivial zero set. [Stone generator](Lean/HilbertPolya/WeilDilation.lean#L84) · [Differential action](Lean/HilbertPolya/Identification.lean#L92) · [Density](Lean/HilbertPolya/Synthesis.lean#L100) · [Full zero-set identity](Lean/HilbertPolya/Identification.lean#L107)
-
-The RH implication through step 4 can be checked directly in Lean.
-
-```lean
-import HilbertPolya.PrimeDilationFromWindows
-import HilbertPolya.ZeroDetection
-
-open HilbertPolya.Weil
-
-example (hw : SparsePrimeWindows) : RiemannHypothesis :=
-  rh_of_windowTransfer (windowTransfer_of_primeCutoff (primeCutoffTransfer_of_sparsePrimeWindows hw))
-```
-
-## The operator
-
-In these Fourier coordinates, $(Da)_\gamma=\gamma a_\gamma$. Its domain consists of the square-summable vectors *a* for which $\sum_\gamma \gamma^2 |a_\gamma|^2<\infty$. Each distinct ordinate indexes one coordinate. A zero of multiplicity $m_\gamma$ contributes weight $m_\gamma$ to the squared norm of its Fourier sample. [Construction and spectral model](Lean/README.md#the-operator)
+The spectrum is $\Gamma$. To see that it accounts for every nontrivial zeta zero, apply the transfer from the group’s bounded coefficient. Any hypothetical off-axis root of $X$ would make every test multiplier vanish there, while a compactly supported test has a nonvanishing multiplier at that point. This gives the full zero-set identity in the problem statement. Each distinct ordinate has a one-dimensional eigenspace. For a test class, the spectral mass at $\gamma$ is $m_\gamma|\widehat f(\gamma)|^2$. [Parseval](Lean/HilbertPolya/Parseval.lean#L42) · [Density](Lean/HilbertPolya/Identification.lean#L47) · [Maximal graph](Lean/HilbertPolya/Identification.lean#L83) · [Single-coordinate eigenspaces](Lean/HilbertPolya/Diagonal.lean#L142) · [Full zero-set identity](Lean/HilbertPolya/Identification.lean#L122)
 
 ## Reproduce the Lean check
 
@@ -150,6 +142,6 @@ lake build
 lake env lean Audit.lean
 ```
 
-The project pins Lean 4.35.0 and its mathlib revision. A separate build checked all 97 conditional operator modules under Lean 4.33.1. For `HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows`, the axiom audit reports only `propext`, `Classical.choice`, and `Quot.sound`. [Toolchain](Lean/lean-toolchain) · [4.33.1 build output](Lean/verification/frozen-operator-verified.txt) · [Audit source](Lean/Audit.lean)
+The project pins Lean 4.35.0 and its mathlib revision. The archived Lean 4.33.1 build checked all 97 conditional operator modules. Its audit of the earlier proof of `prime_dilation_of_sparsePrimeWindows` reported only `propext`, `Classical.choice`, and `Quot.sound`. The revised proof through `prime_dilation_of_positive` has no build or axiom report yet. [Toolchain](Lean/lean-toolchain) · [4.33.1 build output](Lean/verification/frozen-operator-verified.txt) · [Audit source](Lean/Audit.lean)
 
 The [research logs](research/) trace the mathematical attempts that led to the formal theorem. The [scripts](scripts/) and [data](data/) accompany the numerical experiments discussed there.
