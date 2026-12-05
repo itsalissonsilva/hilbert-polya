@@ -1,0 +1,42 @@
+Source revision: ca1336e871607bdf0aaff7b7e9c8a48ff3a21637
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib: 56a005855ea17e0b0958f73ec801ae140b0a1679
+Working directory: Lean
+Command: lake build
+Incremental build output (rebuilt project modules and final status):
+
+⚠ [3859/3891] Built HilbertPolya.WeilDilation (342s)
+⚠ [3860/3891] Built HilbertPolya.FormLaws (53s)
+⚠ [3861/3891] Built HilbertPolya.PrimeContinuity (77s)
+⚠ [3862/3891] Built HilbertPolya.PrimeWitness (83s)
+⚠ [3863/3891] Built HilbertPolya.ArchIntegrable (124s)
+⚠ [3864/3891] Built HilbertPolya.Identification (87s)
+✔ [3865/3891] Built HilbertPolya.GlobalCorrelation (87s)
+⚠ [3866/3891] Built HilbertPolya.PrimeJumpTransform (89s)
+✔ [3867/3891] Built HilbertPolya.PositivityIntegrable (68s)
+⚠ [3868/3891] Built HilbertPolya.LaggedPrimeTest (56s)
+⚠ [3869/3891] Built HilbertPolya.PrimeOperator (55s)
+⚠ [3870/3891] Built HilbertPolya.CrossingCriterion (68s)
+✔ [3871/3891] Built HilbertPolya.PrimeWindowTransfer (107s)
+⚠ [3872/3891] Built HilbertPolya.CausalConvolution (55s)
+⚠ [3873/3891] Built HilbertPolya.CausalTransform (52s)
+⚠ [3874/3891] Built HilbertPolya.VerticalInversion (58s)
+⚠ [3875/3891] Built HilbertPolya.CrossingGeometry (64s)
+⚠ [3876/3891] Built HilbertPolya.ThetaIdentification (65s)
+✔ [3877/3891] Built HilbertPolya.GammaHalf (91s)
+✔ [3878/3891] Built HilbertPolya.PoleHalves (91s)
+⚠ [3879/3891] Built HilbertPolya.WeilPrimeVertical (94s)
+✔ [3880/3891] Built HilbertPolya.CausalCorrection (93s)
+⚠ [3881/3891] Built HilbertPolya.GammaBoundary (62s)
+✔ [3882/3891] Built HilbertPolya.PrimeCausalNull (59s)
+✔ [3883/3891] Built HilbertPolya.WindowTransferAssembly (74s)
+✔ [3884/3891] Built HilbertPolya.ArchCausalTransfer (75s)
+⚠ [3885/3891] Built HilbertPolya.WeilFullVertical (86s)
+✔ [3886/3891] Built HilbertPolya.ArithmeticCutoff (52s)
+⚠ [3887/3891] Built HilbertPolya.WeilContour (52s)
+✔ [3888/3891] Built HilbertPolya.WindowCutoff (39s)
+⚠ [3889/3891] Built HilbertPolya.PrimeDilationFromWindows (45s)
+✔ [3890/3891] Built HilbertPolya (55s)
+Build completed successfully (3891 jobs).
+real	26m38.637s
+exit=0

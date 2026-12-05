@@ -8,6 +8,8 @@ __pycache__/
 /Lean/verification/*
 !/Lean/verification/build.txt
 !/Lean/verification/audit.txt
+!/Lean/verification/revised-operator-build.txt
+!/Lean/verification/revised-operator-audit.txt
 !/Lean/verification/frozen-operator-verified.txt
 !/Lean/verification/frozen-operator-audit.txt
 !/Lean/verification/frozen-archive-image.txt

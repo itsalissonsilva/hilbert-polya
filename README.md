@@ -9,9 +9,9 @@ Can the primes be used to construct a self-adjoint dilation operator *D* whose s
 = \lbrace \tfrac{1}{2} + i\gamma \mid \gamma \in \sigma(D) \rbrace .
 ```
 
-**Checked result.** The proof uses the untwisted sparse-window prime estimate from Alpöge’s work. Lean verifies the construction and spectral identification of the prime-side dilation operator from that estimate. Given the prime estimate `SparsePrimeWindows`, Lean constructs *D* from the Weil form, proves self-adjointness, and identifies its spectrum as above. A self-adjoint operator has real spectrum, so the identity places every nontrivial zero on the line with real part ½. An unconditional proof along this route still requires a checked proof of the prime estimate. [Operator theorem](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L45) · [Printed theorem and axioms](Lean/verification/frozen-operator-audit.txt)
+**Checked result.** The proof uses the untwisted sparse-window prime estimate from Alpöge’s work. Lean verifies the construction and spectral identification of the prime-side dilation operator from that estimate. Given the prime estimate `SparsePrimeWindows`, Lean constructs *D* from the Weil form, proves self-adjointness, and identifies its spectrum as above. A self-adjoint operator has real spectrum, so the identity places every nontrivial zero on the line with real part ½. An unconditional proof along this route still requires a checked proof of the prime estimate. [Operator theorem](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L45) · [Printed theorem and axioms](Lean/verification/revised-operator-audit.txt#L411)
 
-The archived build checked this conditional statement with its earlier proof. The revised source introduces `prime_dilation_of_positive`, which uses the dilation group’s own correlation bound to identify its spectrum. This revision awaits a Lean build. [Revised proof](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L21) · [Archived build](Lean/verification/frozen-operator-verified.txt)
+Lean 4.35.0 checked the revised proof. The windows supply positivity of the Weil form. From positivity, `prime_dilation_of_positive` constructs the generator and uses the dilation group’s own correlation bound to identify its spectrum. [Revised proof](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L21) · [Build output](Lean/verification/revised-operator-build.txt) · [Printed theorems and axioms](Lean/verification/revised-operator-audit.txt#L390)
 
 ## From prime windows to the dilation spectrum
 
@@ -142,6 +142,6 @@ lake build
 lake env lean Audit.lean
 ```
 
-The project pins Lean 4.35.0 and its mathlib revision. The archived Lean 4.33.1 build checked all 97 conditional operator modules. Its audit of the earlier proof of `prime_dilation_of_sparsePrimeWindows` reported only `propext`, `Classical.choice`, and `Quot.sound`. The revised proof through `prime_dilation_of_positive` has no build or axiom report yet. [Toolchain](Lean/lean-toolchain) · [4.33.1 build output](Lean/verification/frozen-operator-verified.txt) · [Audit source](Lean/Audit.lean)
+The pinned Lean 4.35.0 build and axiom audit both exited successfully. For each of `prime_dilation_of_positive` and `prime_dilation_of_sparsePrimeWindows`, the audit reports `propext`, `Classical.choice`, and `Quot.sound`. Lean 4.33.1 checked the earlier proof. [Toolchain](Lean/lean-toolchain) · [Revised axiom report](Lean/verification/revised-operator-audit.txt#L390) · [Earlier 4.33.1 build](Lean/verification/frozen-operator-verified.txt)
 
 The [research logs](research/) trace the mathematical attempts that led to the formal theorem. The [scripts](scripts/) and [data](data/) accompany the numerical experiments discussed there.
