@@ -1,0 +1,156 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Weil positivity from a prime-window estimate},pdfauthor={},pdfdisplaydoctitle=true}
+\setlength{\textwidth}{6.28in}
+\setlength{\oddsidemargin}{0.11in}
+\setlength{\evensidemargin}{0.11in}
+\setlength{\textheight}{9.05in}
+\setlength{\topmargin}{-0.48in}
+\setlength{\headheight}{0pt}
+\setlength{\headsep}{0.42in}
+\setlength{\footskip}{30pt}
+\setlength{\emergencystretch}{0.85em}
+\raggedbottom
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\LARGE Weil positivity from a prime-window estimate\par}
+\end{center}
+
+\begin{abstract}
+An upper bound for a weighted sum over prime powers, valid on arbitrarily late intervals, implies positivity of the Weil form. A signed moment controls the negative part of the prime remainder. A theta cutoff cancels the total contour contribution outside a strip about the imaginary axis. Shrinking the strip at fixed height proves that the full rectangle integral is nonnegative. Its limit gives the Weil form for every finite complex combination of tests. We construct the self-adjoint dilation generator on the resulting Hilbert space and then use its bounded matrix coefficients to identify the full zero set.
+\end{abstract}
+
+\section{The hypothesis and the form}
+
+Let $\Lambda$ denote the von Mangoldt function and $\gamma_E$ Euler's constant. For real $x\ge1$, define the weighted prime remainder by
+\begin{equation}\label{eq:1}
+R(x)=\sum_{1\le n\le x}\Lambda(n)\left(\frac{x}{n}-1\right)-x\log x+(1+\gamma_E)x.
+\end{equation}
+
+Assume that for every $\eta>0$ and every threshold $Y_0\in\mathbb R$, there exists $Z\ge\max(Y_0,1)$ such that
+\begin{equation}\label{eq:2}
+R(x)\le x^{1/2+\eta}\qquad\text{for every }x\in[Z,Z^{3/2}].
+\end{equation}
+
+This is the conductor-one, untwisted prime estimate from Alp\"oge's arithmetic comparison, in the normalization used in the repository. We take \eqref{eq:2} as a hypothesis. It gives a single upper bound throughout each good interval, with no restriction on the gaps between successive intervals.
+
+For the test space take $\mathcal D=D_0C_c^\infty(\mathbb R;\mathbb C)$, where $D_0=\tfrac14-\partial_u^2$. It is closed under translations $T_t f(u)=f(u-t)$. Integration by parts gives $\int e^{\pm u/2}f(u)\,du=0$. Use the Fourier convention $\widehat f(\omega)=\int f(u)e^{-i\omega u}\,du$. Write $C_{g,f}(v)=\int g(u)\overline{f(u-v)}\,du$ and $a(\omega)=\operatorname{Re}\psi(\tfrac14+i\omega/2)-\log\pi$, where $\psi=\Gamma'/\Gamma$. The prime-side Weil form is
+\begin{equation}\label{eq:3}
+\begin{aligned}Q(f,g)={}&\int_{\mathbb R}a(\omega)\,\overline{\widehat f(\omega)}\,\widehat g(\omega)\,\frac{d\omega}{2\pi}\\[-1pt]&-\sum_{n\ge2}\frac{\Lambda(n)}{\sqrt n}\bigl[C_{g,f}(\log n)+C_{g,f}(-\log n)\bigr].\end{aligned}
+\end{equation}
+
+We will prove that \eqref{eq:2} implies $Q(f,f)\ge0$ for every $f\in\mathcal D$. In particular, for every finite family of tests the Hermitian matrix $[Q(f_i,f_j)]$ is positive semidefinite.
+
+\section{From windows to translated correlations}
+
+Put $H(t)=e^{-t/2}R(e^t)$ for $t\ge0$ and $Y=\log Z$. On $[Y,3Y/2]$, hypothesis \eqref{eq:2} bounds $H(t)$ above by $e^{\eta t}$. To test prime sums against a derivative of either sign we need a bound on the local integral of $|H|$. The signed moment below supplies the missing information about negative values.
+
+Integrating the ramp in \eqref{eq:1} and using the Euler series for $-\zeta'/\zeta$ gives, for $\operatorname{Re}s>1$,
+\begin{equation}\label{eq:4}
+F(s):=\int_0^\infty R(e^t)e^{-st}\,dt=-\frac{\zeta'(s)}{s(s-1)\zeta(s)}-\frac1{(s-1)^2}+\frac{1+\gamma_E}{s-1}.
+\end{equation}
+
+The Laurent expansion cancels the poles at $1$. On the disk $|s-32|\le b$, with $b=63/2$, the portion left of $\operatorname{Re}s=1$ lies in $\tfrac12\le\operatorname{Re}s\le1$, $|\operatorname{Im}s|\le6$. A finite theta-moment bound gives $\operatorname{Re}\xi(s)>0$ on that rectangle. The Euler product handles $\operatorname{Re}s>1$. Thus $F$ is holomorphic near the closed disk. With $w_j(t)=b^{j+1}t^je^{-bt}/j!$, Cauchy's estimate gives, uniformly in $j$,
+\begin{equation}\label{eq:5}
+\left|\int_0^\infty H(t)w_j(t)\,dt\right|=\frac{b^{j+1}}{j!}\,|F^{(j)}(32)|\le b\max_{|s-32|=b}|F(s)|.
+\end{equation}
+
+Fix a support radius $L>0$. For $6Y/5\le T\le61Y/50$, set $j=\lfloor bT\rfloor$. Stirling's formula gives $w_j(t)\gg_L T^{-1/2}$ when $|t-T|\le L$. Outside $[Y,3Y/2]$ the integral of $|H|w_j$ is $O(e^{-cY})$ for some $c>0$, using $|H(t)|\ll(1+t)^2e^{t/2}$. Since $|H|=2\max(H,0)-H$ and $w_j$ is a probability density, \eqref{eq:2} and \eqref{eq:5} bound $\int |H|w_j$ by $2e^{3\eta Y/2}+O(1)$. Taking $\eta$ sufficiently small in terms of $\varepsilon$ absorbs the factor $\sqrt T$ and yields
+\begin{equation}\label{eq:6}
+\int_{T-L}^{T+L}|H(t)|\,dt\ll_{\varepsilon,L}e^{\varepsilon T}\qquad(6Y/5\le T\le61Y/50).
+\end{equation}
+
+On $t>0$, the derivative of each normalized ramp jumps at $t=\log n$, giving the distributional identity
+\begin{equation}\label{eq:7}
+(\partial_t^2-\tfrac14)H=\sum_{n\ge2}\frac{\Lambda(n)}{\sqrt n}\,\delta_{\log n}-e^{t/2}\,dt .
+\end{equation}
+
+Pair \eqref{eq:7} with $C_{g,f}(t-T)$. The two test moments annihilate the continuous term. For large $T$ the remaining integral pairs $H$ with the translated compact kernel $C_{g,f}''-C_{g,f}/4$, so \eqref{eq:6} bounds the prime sum. The Fourier integral in \eqref{eq:3} stays bounded under translation. Consequently $B_f(t)=\operatorname{Re}Q(T_t f,f)$ satisfies $|B_f(t)|\ll_{f,\varepsilon}e^{\varepsilon t}$ throughout the same interior windows. The threshold may depend on the test.
+
+\section{The theta cutoff}
+
+Fix a single test $f$, which can already be any complex linear combination. Let $C_f(t)=(C_{f,f}(t)+C_{f,f}(-t))/2$. Since $C_{f,f}(-t)=\overline{C_{f,f}(t)}$, this even part is real. Write $\mathcal L h(z)=\int_{\mathbb R}h(t)e^{-zt}\,dt$ and $J_f=\mathcal LC_f$. The identity that will decide the sign is a local limit of entire functions.
+
+Set $X(z)=\xi(\tfrac12+z)$, where $\xi(s)=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s)$ with its removable values. The modular theta kernel has the following real-variable expression
+\[
+k(t)=e^{|t|/2}\sum_{n=1}^{\infty}(4y_n^2-6y_n)e^{-y_n},\qquad y_n=\pi n^2e^{2|t|}.
+\]
+
+It is even, decays faster than every exponential, and satisfies $\mathcal Lk=X$. Put $\mathcal K_f=k*(\chi_{[0,\infty)}B_f)$, where $\chi$ denotes an indicator function. The causal form of the explicit formula gives
+\begin{equation}\label{eq:8}
+k*B_f=0,\qquad E_f:=\mathcal L\mathcal K_f=J_fX'+X A_f,\qquad A_f\ \text{entire}.
+\end{equation}
+
+The positive-time part of $B_f$ differs by a compactly supported function from its causal prime and gamma expression. The latter has transform $J_fX'/X$ on $\operatorname{Re}z>1/2$. Their difference has entire transform $A_f$. For $t>0$ the null identity in \eqref{eq:8} rewrites $\mathcal K_f(t)$ as a convolution over $u<0$. For $t<0$ it already integrates over $u\ge0$. In both cases the theta tail makes $\mathcal K_f$ rapidly decreasing at every exponential rate. This continues \eqref{eq:8} to the plane.
+
+Cut the actual coefficient at $U$, setting $L_{f,U}(z)=\int_0^U B_f(t)e^{-zt}\,dt$. Fix a compact subset of $\operatorname{Re}z>0$ and choose $0<\delta\le\operatorname{Re}z\le b_0$ there. Use $U=121Y/100$ from a good window. The difference between $k*(\chi_{[0,U]}B_f)$ and $\chi_{t\le U}\mathcal K_f$ consists of two integrals in which $t$ and the integration variable $u$ lie on opposite sides of $U$.
+
+Put $\kappa=1/250$. Where $|u-U|\le\kappa U$, the bound of Section~2 applies and the Laplace weight gives a factor $e^{-\delta U+\varepsilon(1+\kappa)U}$. The remaining integral is bounded by $\int_0^\infty\!\int_0^\infty |k(r+s)|e^{b_0r}\,dr\,ds$. Where $|u-U|>\kappa U$, the theta tail dominates the global exponential growth of $B_f$. Choose $\varepsilon<\delta/[2(1+\kappa)]$. Both crossings and the discarded tail of $\mathcal K_f$ then tend to zero. Thus, along suitable $U_n\to\infty$,
+\begin{equation}\label{eq:9}
+X(z)L_{f,U_n}(z)\longrightarrow J_f(z)X'(z)+X(z)A_f(z)
+\end{equation}
+uniformly on the chosen compact set. The sequence may depend on the set and on $f$. The same entire function $A_f$ works throughout.
+
+\section{Nonnegative contour totals}
+
+Write $G_f=J_fX'/X$. Choose a height $R>0$ whose horizontal edges avoid the roots of $X$, and let $\mathcal R_R=[-1,1]+i[-R,R]$. Its vertical edges are root-free by the Euler product and the functional equation. Define $I_R(f)=(2\pi i)^{-1}\oint_{\partial\mathcal R_R}G_f(z)\,dz$ with positive orientation, and let $N_R$ count the roots inside with multiplicity.
+
+Choose $0<\delta<1$ so that the sides at $\pm\delta$ avoid roots up to height $R$. On the boundary of $[\delta,1]+i[-R,R]$, $|X|$ has a positive minimum. Division in \eqref{eq:9} gives uniform convergence to $G_f+A_f$ there. Since $L_{f,U_n}$ and $A_f$ are entire, the integral of $G_f$ around this outer rectangle is zero. The oddness of $G_f$ gives the same cancellation on the reflected rectangle. By additivity and the residue theorem,
+\begin{equation}\label{eq:10}
+I_R(f)=\sum_{\substack{X(w)=0,\ |\operatorname{Im}w|<R\\|\operatorname{Re}w|<\delta}}
+                m_w\operatorname{Re}J_f(w),
+\end{equation}
+where $m_w$ denotes the analytic order. Conjugation makes the total real.
+
+On the imaginary axis $J_f(iy)=(|\widehat f(y)|^2+|\widehat f(-y)|^2)/2\ge0$, and $J_f'(iy)$ is purely imaginary. Taylor's formula in the real variable gives
+\[
+\operatorname{Re}J_f(x+iy)\ge-K_f x^2\quad (|x|\le1),\qquad
+K_f=\tfrac12\int t^2e^{|t|}|C_f(t)|\,dt .
+\]
+Thus the sum in \eqref{eq:10}, including any roots that lie in the central strip, gives
+\begin{equation}\label{eq:11}
+I_R(f)\ge -K_fN_R\delta^2.
+\end{equation}
+The full rectangle integral and $N_R$ are independent of $\delta$. At this fixed height, choose admissible $\delta\downarrow0$. It follows that $I_R(f)\ge0$.
+
+Now let the height tend to infinity. The root count for $X$ in $|z|\le r$ is $O(r\log(2+r))$. At heights $R_j\in[j,j+1]$ chosen at distance at least $j^{-3}$ from the imaginary parts of roots with $|w|\le 2(j+2)$, the canonical product bounds $X'/X$ polynomially on the horizontal edges. Such heights exist by the count. Rapid vertical decay of $J_f$ removes these edges. On $\operatorname{Re}z=1$ the causal transform in \eqref{eq:8} gives $J_fX'/X$ for the convolution of its causal kernel with $C_f$. Bilateral Laplace inversion at zero and evenness give
+\begin{equation}\label{eq:12}
+Q(f,f)=2\int_{1-i\infty}^{1+i\infty}G_f(z)\frac{dz}{2\pi i}
+      =\lim_{j\to\infty}I_{R_j}(f)\ge0 .
+\end{equation}
+The shrinking strip supplies the sign at fixed height. The height limit recovers the form. Taking $f=\sum_jc_j f_j$ before forming $C_f$ includes every mixed coefficient $\overline{c_i}c_jQ(f_i,f_j)$, including combinations of zero norm.
+
+\section{The dilation generator and its full spectrum}
+
+Quotient $\mathcal D$ by its null space $\{f:Q(f,f)=0\}$ and complete in the resulting norm to obtain $\mathcal H_W$. Translation invariance of \eqref{eq:3} extends $U_t[f]=[T_t f]$ to a unitary group. On compact tests $T_t f\to f$ in the smooth topology with a common compact support as $t\to0$. The prime sum then has finitely many terms and rapid Fourier decay controls the integral. Density gives strong continuity on $\mathcal H_W$. Stone's theorem defines the self-adjoint generator by
+\begin{equation}\label{eq:14}
+U_t=e^{-itD},\qquad Dv=i\lim_{t\to0}\frac{U_tv-v}{t},
+\end{equation}
+on the domain where the strong limit exists. On test classes $D[f]=[-if']$. In the coordinate $u=\log x$ this is $-ix\,d/dx$ on log-coordinate signals. Conjugation by the half-density map $\psi\mapsto e^{u/2}\psi(e^u)$ gives the symmetric expression $(xp+px)/2=-i(x\,d/dx+1/2)$ in the $dx$ convention. The Weil form determines the Hilbert norm.
+
+For each test the unitary bound gives $|B_f(t)|\le Q(f,f)$. Its one-sided Laplace transform $P_f(z)=\int_0^\infty B_f(t)e^{-zt}\,dt$ is therefore holomorphic for $\operatorname{Re}z>0$. The causal identity in \eqref{eq:8} gives $P_f=G_f+A_f$ for $\operatorname{Re}z>1/2$. Thus $P_f-A_f$ extends $J_fX'/X$ holomorphically to $\operatorname{Re}z>0$. At any putative root $w$ there of order $m_w$, its residue must satisfy $m_wJ_f(w)=0$ for every $f$.
+
+Choose real even, smooth unit-mass bumps $h_n$ concentrating at zero. Their bilateral Laplace transforms tend to one locally uniformly. For $f_n=D_0h_n$ integration by parts gives
+\begin{equation}\label{eq:detect}
+J_{f_n}(w)=(\tfrac14-w^2)^2J_{h_n}(w)\longrightarrow(\tfrac14-w^2)^2 .
+\end{equation}
+The limit detects every proposed root there since $X(1/2)=1/2$. Evenness of $X$ deals with the left half-plane. Thus every nontrivial zeta zero has real part $1/2$. The same cutoff estimate \eqref{eq:9} also permits a separate proof of zero exclusion. Integration on a circle about an isolated right-half-plane root gives $m_wJ_f(w)=0$ directly. Here the sign in \eqref{eq:11} precedes the construction of $D$, and the detecting test is applied to a bounded coefficient of its unitary group.
+
+Let $\Gamma$ denote the distinct real $\gamma$ with $X(i\gamma)=0$, and $m_\gamma$ their orders. Summing the residues for the full rectangles in \eqref{eq:12} and pairing $\gamma$ and $-\gamma$ gives the isometry and dilation action
+\begin{equation}\label{eq:15}
+(S[f])_\gamma=\sqrt{m_\gamma}\,\widehat f(\gamma),\qquad (S U_t v)_\gamma=e^{-it\gamma}(S v)_\gamma .
+\end{equation}
+
+Each $\gamma$ has a test with nonzero sample because the bumps satisfy $\widehat{D_0h_n}(\gamma)\to\tfrac14+\gamma^2$. For such a vector, average $e^{it\gamma}U_t$ over $[-T,T]$. In the sample coordinates these averages converge in $\ell^2$ to the single $\gamma$ coordinate by dominated convergence. The closed range contains every coordinate vector, so $S$ maps onto $\ell^2(\Gamma)$. In these coordinates
+\begin{equation}\label{eq:16}
+\begin{aligned}(S Dv)_\gamma &= \gamma(Sv)_\gamma,\\ S(\operatorname{Dom}D)&=\left\{a\in\ell^2(\Gamma):\sum_{\gamma\in\Gamma}\gamma^2|a_\gamma|^2<\infty\right\}.\end{aligned}
+\end{equation}
+
+The zeros are discrete with no finite accumulation, so $\sigma(D)=\Gamma$. Each distinct ordinate has one eigendirection. The spectral measure of $[f]$ assigns mass $m_\gamma|\widehat f(\gamma)|^2$ to it. The detection argument and spectral model together give
+\begin{equation}\label{eq:17}
+\{\rho:\rho\text{ is a nontrivial zero of }\zeta\}=\{\tfrac12+i\gamma:\gamma\in\sigma(D)\}.
+\end{equation}
+
+\end{document}

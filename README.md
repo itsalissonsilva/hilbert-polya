@@ -145,4 +145,4 @@ lake env lean Audit.lean
 
 The pinned Lean 4.35.0 build and dependency audit both exited successfully. For the aggregate positivity theorem and both operator theorems, Lean reports `propext`, `Classical.choice`, and `Quot.sound`. Lean 4.33.1 checked an earlier proof. [Toolchain](Lean/lean-toolchain) · [Dependency and axiom report](Lean/verification/aggregate-operator-audit.txt) · [Earlier 4.33.1 build](Lean/verification/frozen-operator-verified.txt)
 
-The [research logs](research/) trace the mathematical attempts that led to the formal theorem. The [scripts](scripts/) and [data](data/) accompany the numerical experiments discussed there.
+The [manuscript](research/58_weil_positivity_from_a_prime_window_estimate_revised.pdf) gives the contour argument, dilation construction and spectral identification. Its [LaTeX source](research/58_weil_positivity_from_a_prime_window_estimate_revised.tex) is included. The [research logs](research/) trace the mathematical attempts that led to the formal theorem. The [scripts](scripts/) and [data](data/) accompany the numerical experiments discussed there.
