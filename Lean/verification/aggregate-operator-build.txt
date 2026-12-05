@@ -1,0 +1,16 @@
+Command: lake build
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+Build transcript (target and completion lines)
+⚠ [3790/3895] Replayed HilbertPolya.AggregatePartition
+⚠ [3889/3895] Built HilbertPolya.MultiplierQuadratic (152s)
+⚠ [3890/3895] Built HilbertPolya.WeilContour (156s)
+⚠ [3891/3895] Built HilbertPolya.AggregateCutoff (155s)
+⚠ [3892/3895] Built HilbertPolya.AggregateStrip (59s)
+⚠ [3893/3895] Built HilbertPolya.PrimeDilationFromWindows (57s)
+✔ [3894/3895] Built HilbertPolya (57s)
+Build completed successfully (3895 jobs).
+
+Confirmation with the same sources
+Build completed successfully (3895 jobs).
+Exit code: 0

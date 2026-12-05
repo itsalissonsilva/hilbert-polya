@@ -9,9 +9,9 @@ Can the primes be used to construct a self-adjoint dilation operator *D* whose s
 = \lbrace \tfrac{1}{2} + i\gamma \mid \gamma \in \sigma(D) \rbrace .
 ```
 
-**Checked result.** The proof uses the untwisted sparse-window prime estimate from Alpöge’s work. Lean verifies the construction and spectral identification of the prime-side dilation operator from that estimate. Given the prime estimate `SparsePrimeWindows`, Lean constructs *D* from the Weil form, proves self-adjointness, and identifies its spectrum as above. A self-adjoint operator has real spectrum, so the identity places every nontrivial zero on the line with real part ½. An unconditional proof along this route still requires a checked proof of the prime estimate. [Operator theorem](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L45) · [Printed theorem and axioms](Lean/verification/revised-operator-audit.txt#L411)
+**Checked result.** The proof uses the untwisted sparse-window prime estimate from Alpöge’s work. Lean verifies the construction and spectral identification of the prime-side dilation operator from that estimate. Given the prime estimate `SparsePrimeWindows`, Lean constructs *D* from the Weil form, proves self-adjointness, and identifies its spectrum as above. A self-adjoint operator has real spectrum, so the identity places every nontrivial zero on the line with real part ½. An unconditional proof along this route still requires a checked proof of the prime estimate. [Operator theorem](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L68) · [Printed theorem and axioms](Lean/verification/aggregate-operator-audit.txt#L74)
 
-Lean 4.35.0 checked the revised proof. The windows supply positivity of the Weil form. From positivity, `prime_dilation_of_positive` constructs the generator and uses the dilation group’s own correlation bound to identify its spectrum. [Revised proof](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L21) · [Build output](Lean/verification/revised-operator-build.txt) · [Printed theorems and axioms](Lean/verification/revised-operator-audit.txt#L390)
+Lean 4.35.0 checked Log 55’s order of proof. The theta cutoff and shrinking-strip inequality give nonnegative contour totals at each good height. Their limit gives Weil positivity. The proof then constructs the generator and uses the dilation group’s correlation bound to identify its spectrum. [Lean proof](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L24) · [Build output](Lean/verification/aggregate-operator-build.txt) · [Dependency and axiom audit](Lean/verification/aggregate-operator-audit.txt)
 
 ## From prime windows to the dilation spectrum
 
@@ -73,20 +73,21 @@ Applying this to a finite complex combination of tests retains its cross terms. 
 
 ### 3. Obtain the sign of the Weil form
 
-Write $X(z)=\xi(1/2+z)$ and let $J_f$ be the Laplace transform of the symmetrized autocorrelation of $f$. For a finite cutoff $F_{f,T}(z)=\int_0^T e^{-zu}B_f(u)\,du$, the theta identity and the correlation estimates on the windows give a locally uniform limit near each point with positive real part.
+Write $X(z)=\xi(1/2+z)$ and let $J_f$ be the Laplace transform of the symmetrized autocorrelation of $f$. On each closed strip $0<\delta\le\Re z\le1$, the theta identity and the prime windows supply finite cutoffs $F_{f,T}(z)=\int_0^T e^{-zu}B_f(u)\,du$ with
 
 ```math
 X(z)F_{f,T_n}(z)\longrightarrow J_f(z)X'(z)+X(z)E_f(z).
 ```
 
-Here $E_f$ is entire and the cutoffs may depend on the neighborhood. At a root $w$ of order $m$, the limit vanishes to order at least $m$, whereas $X'$ vanishes to order $m-1$. Thus $J_f(w)=0$. Evenness extends this conclusion to any root off the imaginary axis. For a root on the axis, the real part of $J_f$ is the average of two squared Fourier amplitudes and is nonnegative. The mixed explicit formula now gives
+Here $E_f$ is entire. Fix an admissible height $R$ and let $I_R(f)$ be the real part of the normalized contour integral of $J_f X'/X$ around $[-1,1]+i[-R,R]$. The cutoff makes the total integral around each exterior rectangle zero. Throughout the central strip $\Re J_f(w)\ge -K_f\delta^2$. Summing with multiplicity gives
 
 ```math
-\mathrm{Re}\,Q(f,f)
-=\sum_{X(w)=0}m_w\,\mathrm{Re}\,J_f(w)\ge 0 .
+I_R(f)\ge -K_f N_R\delta^2,\qquad
+I_R(f)\ge 0,\qquad
+\lim_{j\to\infty}I_{R_j}(f)=\mathrm{Re}\,Q(f,f).
 ```
 
-The sum includes all roots with their orders $m_w$. Taking $f$ to be any finite complex combination retains every mixed term. As Log 57 observes, cancellation for *all* tests is already strong enough to exclude an off-axis root, because one can choose a test that detects it. The operator construction uses the resulting positivity of $Q$. [Cutoff theorem](Lean/HilbertPolya/WindowCutoff.lean#L8) · [Mixed explicit formula](Lean/HilbertPolya/PrimeDilationFromWindows.lean#L11) · [Positivity](Lean/HilbertPolya/WeilTransfer.lean#L91) · [Log 57](research/57_independent_audit_of_log55.md)
+Here $N_R$ counts all roots in the full rectangle with multiplicity. The middle inequality follows by shrinking $\delta$ **at fixed $R$**. The last equality follows by letting the good heights $R_j$ tend to infinity. Both statements apply to every finite complex combination of tests. The same cutoff also supports a separate proof of zero exclusion using a detecting test. In this construction the detecting test enters during the spectral identification below. [Exterior cancellation](Lean/HilbertPolya/AggregateCutoff.lean) · [Shrinking-strip bound](Lean/HilbertPolya/AggregateStrip.lean) · [Contour limit](Lean/HilbertPolya/WeilContour.lean) · [Log 57](research/57_independent_audit_of_log55.md)
 
 ### 4. Construct the prime-side dilation generator
 
@@ -142,6 +143,6 @@ lake build
 lake env lean Audit.lean
 ```
 
-The pinned Lean 4.35.0 build and axiom audit both exited successfully. For each of `prime_dilation_of_positive` and `prime_dilation_of_sparsePrimeWindows`, the audit reports `propext`, `Classical.choice`, and `Quot.sound`. Lean 4.33.1 checked the earlier proof. [Toolchain](Lean/lean-toolchain) · [Revised axiom report](Lean/verification/revised-operator-audit.txt#L390) · [Earlier 4.33.1 build](Lean/verification/frozen-operator-verified.txt)
+The pinned Lean 4.35.0 build and dependency audit both exited successfully. For the aggregate positivity theorem and both operator theorems, Lean reports `propext`, `Classical.choice`, and `Quot.sound`. Lean 4.33.1 checked an earlier proof. [Toolchain](Lean/lean-toolchain) · [Dependency and axiom report](Lean/verification/aggregate-operator-audit.txt) · [Earlier 4.33.1 build](Lean/verification/frozen-operator-verified.txt)
 
 The [research logs](research/) trace the mathematical attempts that led to the formal theorem. The [scripts](scripts/) and [data](data/) accompany the numerical experiments discussed there.

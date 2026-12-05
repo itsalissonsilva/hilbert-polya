@@ -1,0 +1,84 @@
+Command: lake env lean verification/AggregateAudit.lean
+Exit code: 0
+
+Checked the aggregate positivity proof uses exterior totals, the shrinking-strip bound, and the height limit, independently of the individual-root transfer and spectral identification.
+Checked the operator theorem uses aggregate positivity, the Stone generator, the unitary orbit bound and full zero-set identification.
+theorem HilbertPolya.Weil.positive_of_sparsePrimeWindows : SparsePrimeWindows → Positive :=
+fun hw f =>
+  Exists.casesOn xi_good_horizontal_sequence fun M h =>
+    And.casesOn h fun hM right =>
+      Exists.casesOn right fun T h =>
+        And.casesOn h fun ht right =>
+          And.casesOn right fun hp right =>
+            And.casesOn right fun hb hL =>
+              have hlim :=
+                rectTotal_tendsto_form_of_heights T ht hp hb 4 M hM
+                  (fun n x hx =>
+                    hL n (↑x + ↑(T n) * Complex.I)
+                      (Eq.mpr
+                        (id
+                          (congrFun'
+                            (congrArg LE.le
+                              (congrArg abs
+                                (Eq.trans
+                                  (congrArg (HAdd.hAdd x)
+                                    (Eq.trans (Complex.mul_re (↑(T n)) Complex.I)
+                                      (Eq.trans (congr (congrArg HSub.hSub (mul_zero (T n))) (mul_one 0))
+                                        (sub_self 0))))
+                                  (add_zero x))))
+                            1))
+                        (abs_le.mpr hx))
+                      (of_eq_true
+                        (Eq.trans
+                          (congrFun'
+                            (congrArg Eq
+                              (Eq.trans
+                                (congrArg abs
+                                  (Eq.trans
+                                    (congrArg (HAdd.hAdd 0)
+                                      (Eq.trans (Complex.mul_im (↑(T n)) Complex.I)
+                                        (Eq.trans (congr (congrArg HAdd.hAdd (mul_one (T n))) (mul_zero 0))
+                                          (add_zero (T n)))))
+                                    (zero_add (T n))))
+                                (abs_of_pos (hp n))))
+                            (T n))
+                          (eq_self (T n)))))
+                  f;
+              have hreal :=
+                Filter.Tendsto.comp (ContinuousAt.tendsto (Continuous.continuousAt Complex.continuous_re)) hlim;
+              ge_of_tendsto hreal
+                (Filter.Eventually.of_forall fun n =>
+                  aggregate_strip_nonneg f (T n) fun ε hε =>
+                    exists_small_central_total f (hp n) (hb n)
+                      (fun {a b} hab hside hframe =>
+                        outer_rect_residueTotal_zero hw f hab (LT.lt.le (hp n)) hside hframe)
+                      hε)
+'HilbertPolya.Weil.positive_of_sparsePrimeWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem HilbertPolya.Weil.prime_dilation_of_positive : ∀ (hp : Positive),
+  IsSelfAdjoint generator ∧
+    {s | HilbertPolya.IsNontrivialZetaZero s} =
+        (fun z => 1 / 2 + Complex.I * z) '' HilbertPolya.partialSpectrum generator ∧
+      ∃ e,
+        (∀ (f : TestVector) (γ : ↑HilbertPolya.lineOrdinates),
+            ↑(e (HilbertPolya.FormCompletion.embed f)) γ = sample (asTest f) γ) ∧
+          ∀ (x y : Space), (x, y) ∈ generator.graph ↔ ∀ (γ : ↑HilbertPolya.lineOrdinates), ↑(e y) γ = ↑↑γ * ↑(e x) γ :=
+fun hp =>
+  have hself := prime_generator_of_positive hp;
+  have hc :=
+    primeCutoffTransfer_of_bounded_primeCorrelation fun f =>
+      Exists.intro (form ↑f ↑f).re fun u a => abs_re_form_translate_le_self f u;
+  have horbit := windowTransfer_of_primeCutoff hc;
+  let s := sampling_of_parseval (fourierParseval_of_windowTransfer horbit mixedWeil_explicitFormula);
+  ⟨hself, ⟨generator_zero_locations s horbit, Sampling.fourier_model s⟩⟩
+'HilbertPolya.Weil.prime_dilation_of_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows : ∀ (hw : SparsePrimeWindows),
+  have hp := ⋯;
+  IsSelfAdjoint generator ∧
+    {s | HilbertPolya.IsNontrivialZetaZero s} =
+        (fun z => 1 / 2 + Complex.I * z) '' HilbertPolya.partialSpectrum generator ∧
+      ∃ e,
+        (∀ (f : TestVector) (γ : ↑HilbertPolya.lineOrdinates),
+            ↑(e (HilbertPolya.FormCompletion.embed f)) γ = sample (asTest f) γ) ∧
+          ∀ (x y : Space), (x, y) ∈ generator.graph ↔ ∀ (γ : ↑HilbertPolya.lineOrdinates), ↑(e y) γ = ↑↑γ * ↑(e x) γ :=
+fun hw => prime_dilation_of_positive (positive_of_sparsePrimeWindows hw)
+'HilbertPolya.Weil.prime_dilation_of_sparsePrimeWindows' depends on axioms: [propext, Classical.choice, Quot.sound]

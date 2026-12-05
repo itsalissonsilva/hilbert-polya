@@ -95,18 +95,18 @@ private theorem contour_symmetry (f : tests) (T : ℝ) :
 
 open CutoffEstimate
 
-/-- The full explicit formula follows by shrinking the horizontal error
-along polynomially controlled upper edges. Oddness supplies the lower edge.
-No exclusion of roots within the critical strip is assumed. -/
-theorem mixedExplicitFormula_of_heights (T : ℕ → ℝ)
+/-- The full finite rectangle totals recover the prime form along good heights.
+This limit is independent of the arithmetic argument giving the totals a sign. -/
+theorem rectTotal_tendsto_form_of_heights (T : ℕ → ℝ)
     (ht : Tendsto T atTop atTop) (hp : ∀ n, 0 < T n)
     (hb : ∀ n z, z ∈ rectFrame (-1) 1 (-T n) (T n) → centeredXi z ≠ 0)
     (k : ℕ) (M : ℝ) (hM : 0 ≤ M)
-    (hL : ∀ n x, x ∈ Icc (-1:ℝ) 1 → ‖logDeriv centeredXi ((x:ℂ)+(T n)*I)‖ ≤ M*(T n)^k) :
-    MixedExplicitFormula := by
-  intro f
+    (hL : ∀ n x, x ∈ Icc (-1:ℝ) 1 → ‖logDeriv centeredXi ((x:ℂ)+(T n)*I)‖ ≤ M*(T n)^k)
+    (f : tests) :
+    Tendsto (fun n => ∑ w ∈ rectRoots (-1) 1 (-T n) (T n),
+      (analyticOrderNatAt centeredXi w : ℂ) * multiplier f.val w) atTop
+      (𝓝 ((form f.val f.val).re : ℂ)) := by
   have hψ : GammaHarmonicLimit := GammaEuler.harmonic_limit
-  let Q (w : XiRoot) := (analyticOrderNatAt centeredXi w : ℂ)*multiplier f.val w
   let V := ∫ t : ℝ, integrand f (1+(t:ℂ)*I)
   have hV : Tendsto (fun n => vertical f (T n)) atTop (𝓝 V) := by
     have hi := integrable_full_vertical_angular hψ f
@@ -122,21 +122,34 @@ theorem mixedExplicitFormula_of_heights (T : ℕ → ℝ)
       atTop (𝓝 (2*I*V)) := by
     simp_rw [contour_symmetry]
     simpa using (hH.const_mul (-2)).add (hV.const_mul (2*I))
-  have hr := (rectRootSum_tendsto f T ht).const_mul (2*(Real.pi:ℂ)*I)
-  have he : (2*(Real.pi:ℂ)*I)*(∑' w, Q w) = 2*I*V := by
-    apply tendsto_nhds_unique hr
-    apply hc.congr'
-    filter_upwards with n
-    exact centeredXi_rect_residues _ (differentiable_test_multiplier f)
-      (by norm_num : (-1:ℝ)≤1) (by linarith [hp n] : -T n ≤ T n) (hb n)
   have hver : (Real.pi:ℂ)⁻¹ * V = ((form f.val f.val).re : ℂ) := by
     simpa only [V,integrand,logDeriv_apply,mul_comm] using weil_full_vertical_angular hψ f
-  have heq : (∑' w, Q w) = ((form f.val f.val).re : ℂ) := by
-    have e : (Real.pi:ℂ) * (∑' w, Q w) = V := by
-      apply mul_left_cancel₀ (show (2*I:ℂ) ≠ 0 by norm_num)
-      linear_combination he
-    rw [← e,← mul_assoc,inv_mul_cancel₀ (by exact_mod_cast Real.pi_ne_zero),one_mul] at hver
-    exact hver
+  have hπ : (Real.pi : ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+  have hc' := hc.div_const (2*(Real.pi:ℂ)*I)
+  have hscale : 2*I*V/(2*(Real.pi:ℂ)*I) = ((form f.val f.val).re : ℂ) := by
+    rw [← hver]
+    field_simp [hπ, I_ne_zero]
+    <;> ring
+  rw [hscale] at hc'
+  apply hc'.congr'
+  filter_upwards with n
+  unfold integrand
+  rw [centeredXi_rect_residues _ (differentiable_test_multiplier f)
+    (by norm_num : (-1:ℝ)≤1) (by linarith [hp n] : -T n ≤ T n) (hb n)]
+  exact mul_div_cancel_left₀ _ (mul_ne_zero (mul_ne_zero (by norm_num) hπ) I_ne_zero)
+
+/-- Exhausting the same rectangles gives the unconditional mixed explicit formula. -/
+theorem mixedExplicitFormula_of_heights (T : ℕ → ℝ)
+    (ht : Tendsto T atTop atTop) (hp : ∀ n, 0 < T n)
+    (hb : ∀ n z, z ∈ rectFrame (-1) 1 (-T n) (T n) → centeredXi z ≠ 0)
+    (k : ℕ) (M : ℝ) (hM : 0 ≤ M)
+    (hL : ∀ n x, x ∈ Icc (-1:ℝ) 1 → ‖logDeriv centeredXi ((x:ℂ)+(T n)*I)‖ ≤ M*(T n)^k) :
+    MixedExplicitFormula := by
+  intro f
+  let Q (w : XiRoot) := (analyticOrderNatAt centeredXi w : ℂ)*multiplier f.val w
+  have heq : (∑' w, Q w) = ((form f.val f.val).re : ℂ) :=
+    tendsto_nhds_unique (rectRootSum_tendsto f T ht)
+      (rectTotal_tendsto_form_of_heights T ht hp hb k M hM hL f)
   have hs : Summable Q := by
     apply Summable.of_norm
     simpa [Q,norm_mul] using summable_weil_residue_norm f
