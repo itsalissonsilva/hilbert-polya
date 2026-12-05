@@ -1,0 +1,298 @@
+[
+  {
+    "X": 8,
+    "2L": 2.0794,
+    "m1": 5,
+    "T0": 62.83,
+    "N": 160,
+    "even": {
+      "Q_min_3_eigs": [
+        4.301e-12,
+        6.781e-10,
+        3.075e-08
+      ],
+      "H_min_4_eigs": [
+        -4.514538,
+        0.0,
+        0.0,
+        3e-06
+      ],
+      "morse_index_H_below_minus_1e-9": 1,
+      "2||p_e||^2": 4.55432,
+      "overlap_v1_with_pe_frac": 0.997829,
+      "2|<v1,pe>|^2_over_|lam1|": 1.006621,
+      "secular_E2": {
+        "eta=1e-03": {
+          "LHS_pole_lift": 1.006844,
+          "RHS_1_plus_pos_sum": 1.0066,
+          "secular_val_le_0_needed": -0.000243,
+          "margin_ratio_LHS_over_RHS": 1.000242
+        },
+        "eta=1e-06": {
+          "LHS_pole_lift": 1.006621,
+          "RHS_1_plus_pos_sum": 1.00662,
+          "secular_val_le_0_needed": -0.0,
+          "margin_ratio_LHS_over_RHS": 1.0
+        },
+        "eta=1e-09": {
+          "LHS_pole_lift": 1.006621,
+          "RHS_1_plus_pos_sum": 1.006621,
+          "secular_val_le_0_needed": -0.0,
+          "margin_ratio_LHS_over_RHS": 1.0
+        }
+      }
+    },
+    "odd": {
+      "Q_min_3_eigs": [
+        3.29e-11,
+        5.985e-09,
+        2.418e-07
+      ],
+      "H_min_4_eigs": [
+        0.0,
+        0.0,
+        1.2e-05,
+        0.000265
+      ],
+      "morse_index_H_below_minus_1e-9": 0,
+      "2||p_o||^2": 0.39543,
+      "O2_top5_modes_at_1e-6": 0.001674,
+      "secular_O2": {
+        "eta=1e-03": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 0.996754,
+          "gap_1_minus_O2": 0.003246
+        },
+        "eta=1e-06": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 0.999995,
+          "gap_1_minus_O2": 5e-06
+        },
+        "eta=1e-09": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 1.0,
+          "gap_1_minus_O2": 0.0
+        }
+      }
+    }
+  },
+  {
+    "X": 16,
+    "2L": 2.7726,
+    "m1": 10,
+    "T0": 125.66,
+    "N": 220,
+    "even": {
+      "Q_min_3_eigs": [
+        -2.341e-12,
+        -4.43e-13,
+        7.111e-13
+      ],
+      "H_min_4_eigs": [
+        -6.492298,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "morse_index_H_below_minus_1e-9": 1,
+      "2||p_e||^2": 6.52259,
+      "overlap_v1_with_pe_frac": 0.998611,
+      "2|<v1,pe>|^2_over_|lam1|": 1.003271,
+      "secular_E2": {
+        "eta=1e-03": {
+          "LHS_pole_lift": 1.003425,
+          "RHS_1_plus_pos_sum": 1.003266,
+          "secular_val_le_0_needed": -0.000159,
+          "margin_ratio_LHS_over_RHS": 1.000158
+        },
+        "eta=1e-06": {
+          "LHS_pole_lift": 1.003271,
+          "RHS_1_plus_pos_sum": 1.003271,
+          "secular_val_le_0_needed": -0.0,
+          "margin_ratio_LHS_over_RHS": 1.0
+        },
+        "eta=1e-09": {
+          "LHS_pole_lift": 1.003271,
+          "RHS_1_plus_pos_sum": 1.003271,
+          "secular_val_le_0_needed": -0.0,
+          "margin_ratio_LHS_over_RHS": 1.0
+        }
+      }
+    },
+    "odd": {
+      "Q_min_3_eigs": [
+        -5.244e-12,
+        -1.264e-12,
+        1.947e-13
+      ],
+      "H_min_4_eigs": [
+        -0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "morse_index_H_below_minus_1e-9": 0,
+      "2||p_o||^2": 0.97741,
+      "O2_top5_modes_at_1e-6": 0.0,
+      "secular_O2": {
+        "eta=1e-03": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 0.998863,
+          "gap_1_minus_O2": 0.001137
+        },
+        "eta=1e-06": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 0.999999,
+          "gap_1_minus_O2": 1e-06
+        },
+        "eta=1e-09": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 1.0,
+          "gap_1_minus_O2": 0.0
+        }
+      }
+    }
+  },
+  {
+    "X": 32,
+    "2L": 3.4657,
+    "m1": 20,
+    "T0": 251.33,
+    "N": 320,
+    "even": {
+      "Q_min_3_eigs": [
+        -1.587e-12,
+        -5.948e-13,
+        -7.03e-14
+      ],
+      "H_min_4_eigs": [
+        -8.915538,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "morse_index_H_below_minus_1e-9": 1,
+      "2||p_e||^2": 8.94581,
+      "overlap_v1_with_pe_frac": 0.999255,
+      "2|<v1,pe>|^2_over_|lam1|": 1.002648,
+      "secular_E2": {
+        "eta=1e-03": {
+          "LHS_pole_lift": 1.002761,
+          "RHS_1_plus_pos_sum": 1.002646,
+          "secular_val_le_0_needed": -0.000115,
+          "margin_ratio_LHS_over_RHS": 1.000115
+        },
+        "eta=1e-06": {
+          "LHS_pole_lift": 1.002648,
+          "RHS_1_plus_pos_sum": 1.002648,
+          "secular_val_le_0_needed": -0.0,
+          "margin_ratio_LHS_over_RHS": 1.0
+        },
+        "eta=1e-09": {
+          "LHS_pole_lift": 1.002648,
+          "RHS_1_plus_pos_sum": 1.002648,
+          "secular_val_le_0_needed": -0.0,
+          "margin_ratio_LHS_over_RHS": 1.0
+        }
+      }
+    },
+    "odd": {
+      "Q_min_3_eigs": [
+        -4.575e-12,
+        -9.625e-13,
+        -2.877e-13
+      ],
+      "H_min_4_eigs": [
+        -0.0,
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "morse_index_H_below_minus_1e-9": 0,
+      "2||p_o||^2": 2.01434,
+      "O2_top5_modes_at_1e-6": 0.0,
+      "secular_O2": {
+        "eta=1e-03": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 0.999483,
+          "gap_1_minus_O2": 0.000517
+        },
+        "eta=1e-06": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 0.999999,
+          "gap_1_minus_O2": 1e-06
+        },
+        "eta=1e-09": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 1.0,
+          "gap_1_minus_O2": 0.0
+        }
+      }
+    }
+  },
+  {
+    "X": 64,
+    "2L": 4.1589,
+    "m1": 41,
+    "T0": 515.22,
+    "N": 440,
+    "even": {
+      "Q_min_3_eigs": [
+        -5e-13,
+        -3.771e-13,
+        -1.55e-13
+      ],
+      "H_min_4_eigs": [
+        -12.004633,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "morse_index_H_below_minus_1e-9": 1,
+      "2||p_e||^2": 12.03388,
+      "overlap_v1_with_pe_frac": 0.999399,
+      "2|<v1,pe>|^2_over_|lam1|": 1.001835,
+      "secular_E2": {
+        "eta=1e-03": {
+          "LHS_pole_lift": 1.001918,
+          "RHS_1_plus_pos_sum": 1.001834,
+          "secular_val_le_0_needed": -8.4e-05,
+          "margin_ratio_LHS_over_RHS": 1.000084
+        },
+        "eta=1e-06": {
+          "LHS_pole_lift": 1.001835,
+          "RHS_1_plus_pos_sum": 1.001835,
+          "secular_val_le_0_needed": -0.0,
+          "margin_ratio_LHS_over_RHS": 1.0
+        },
+        "eta=1e-09": {
+          "LHS_pole_lift": 1.001835,
+          "RHS_1_plus_pos_sum": 1.001835,
+          "secular_val_le_0_needed": -0.0,
+          "margin_ratio_LHS_over_RHS": 1.0
+        }
+      }
+    },
+    "odd": {
+      "Q_min_3_eigs": [
+        -1.476e-12,
+        -5.354e-13,
+        -3.96e-13
+      ],
+      "H_min_4_eigs": [
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "morse_index_H_below_minus_1e-9": 0,
+      "2||p_o||^2": 3.71612,
+      "O2_top5_modes_at_1e-6": 0.0,
+      "secular_O2": {
+        "eta=1e-03": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 0.999723,
+          "gap_1_minus_O2": 0.000277
+        },
+        "eta=1e-06": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 1.0,
+          "gap_1_minus_O2": 0.0
+        },
+        "eta=1e-09": {
+          "O2_energy_2<H^-1 po,po>_le_1_needed": 1.0,
+          "gap_1_minus_O2": 0.0
+        }
+      }
+    }
+  }
+]

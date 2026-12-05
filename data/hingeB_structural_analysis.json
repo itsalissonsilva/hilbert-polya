@@ -1,0 +1,104 @@
+{
+  "X16_profile": {
+    "even": {
+      "flat_min_eig": -0.00063883,
+      "nonflat_per_band_min_eig": -4.7994e-06,
+      "v0_freq_peak": 73.74,
+      "v0_bin_mass": {
+        "0_20": 0.11008,
+        "20_T0m30": 0.85842,
+        "trans_T0pm30": 0.01803,
+        "above_T0p30": 0.00874
+      },
+      "candB3_min_eig_core_0_20": -0.2963,
+      "candB3_min_eig_mid_20_T0": -0.0631
+    },
+    "odd": {
+      "flat_min_eig": -0.011863,
+      "nonflat_per_band_min_eig": -1.1646e-05,
+      "v0_freq_peak": 81.14,
+      "v0_bin_mass": {
+        "0_20": 0.12752,
+        "20_T0m30": 0.64313,
+        "trans_T0pm30": 0.0572,
+        "above_T0p30": 0.0637
+      },
+      "candB3_min_eig_core_0_20": -0.3302,
+      "candB3_min_eig_mid_20_T0": -0.0514
+    }
+  },
+  "X32_profile": {
+    "even": {
+      "flat_min_eig": -1.2902e-06,
+      "nonflat_per_band_min_eig": -3.1541e-11,
+      "v0_freq_peak": 154.51,
+      "v0_bin_mass": {
+        "0_20": 0.0592,
+        "20_T0m30": 0.94073,
+        "trans_T0pm30": 1e-05,
+        "above_T0p30": 2e-05
+      },
+      "candB3_min_eig_core_0_20": -0.2039,
+      "candB3_min_eig_mid_20_T0": -0.0242
+    },
+    "odd": {
+      "flat_min_eig": -6.0793e-05,
+      "nonflat_per_band_min_eig": -9.7105e-11,
+      "v0_freq_peak": 154.51,
+      "v0_bin_mass": {
+        "0_20": 0.07576,
+        "20_T0m30": 0.92025,
+        "trans_T0pm30": 0.00013,
+        "above_T0p30": 0.00049
+      },
+      "candB3_min_eig_core_0_20": -0.2008,
+      "candB3_min_eig_mid_20_T0": -0.0158
+    }
+  },
+  "exhaustion_scaling": [
+    {
+      "X": 8,
+      "2L": 2.0794,
+      "m1": 5,
+      "T0": 62.83,
+      "N": 140,
+      "even_b0.08": -0.001241,
+      "odd_b0.08": -0.01819,
+      "even_b0.5": 3.145e-11,
+      "odd_b0.5": 4.813e-11
+    },
+    {
+      "X": 16,
+      "2L": 2.7726,
+      "m1": 10,
+      "T0": 125.66,
+      "N": 220,
+      "even_b0.08": -0.0004055,
+      "odd_b0.08": -0.006763,
+      "even_b0.5": -1.11e-10,
+      "odd_b0.5": -9.232e-10
+    },
+    {
+      "X": 32,
+      "2L": 3.4657,
+      "m1": 20,
+      "T0": 251.33,
+      "N": 340,
+      "even_b0.08": -2.633e-06,
+      "odd_b0.08": -0.0001857,
+      "even_b0.5": 6.388e-13,
+      "odd_b0.5": -1.828e-12
+    },
+    {
+      "X": 64,
+      "2L": 4.1589,
+      "m1": 41,
+      "T0": 515.22,
+      "N": 520,
+      "even_b0.08": -1.48e-08,
+      "odd_b0.08": -1.26e-05,
+      "even_b0.5": 7.674e-14,
+      "odd_b0.5": -8.435e-13
+    }
+  ]
+}

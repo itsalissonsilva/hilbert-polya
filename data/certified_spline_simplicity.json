@@ -1,0 +1,38 @@
+{
+  "q=15_log8_n=42": {
+    "q": 15,
+    "window": "log 8",
+    "n": 42,
+    "dps": 70,
+    "n_gl": 72,
+    "bits": 220,
+    "max_G_entry_enclosure_width": "2.433e-44",
+    "max_B_entry_enclosure_width": "1.318e-82",
+    "lambda_1_rigorous_upper_bound": "2.843073001e-12",
+    "lambda_2_rigorous_lower_bound_s2": "4.689346683e-11",
+    "certified_ratio_lb_s2_over_U1": "16.4939",
+    "complement_M_enclosure_op_norm_bound": "5.438e-43",
+    "complement_exact_cholesky_residual_r": "1.868e-66",
+    "complement_certified_positivity_margin": "1.953e-63",
+    "EXACT_PENCIL_SIMPLE_CERTIFIED": true,
+    "seconds": 60.61
+  },
+  "q=20_log8_n=57": {
+    "q": 20,
+    "window": "log 8",
+    "n": 57,
+    "dps": 70,
+    "n_gl": 72,
+    "bits": 220,
+    "max_G_entry_enclosure_width": "1.812e-44",
+    "max_B_entry_enclosure_width": "9.883e-83",
+    "lambda_1_rigorous_upper_bound": "3.136133162e-13",
+    "lambda_2_rigorous_lower_bound_s2": "5.740546302e-12",
+    "certified_ratio_lb_s2_over_U1": "18.3045",
+    "complement_M_enclosure_op_norm_bound": "5.058e-43",
+    "complement_exact_cholesky_residual_r": "2.686e-66",
+    "complement_certified_positivity_margin": "2.526e-63",
+    "EXACT_PENCIL_SIMPLE_CERTIFIED": true,
+    "seconds": 91.71
+  }
+}

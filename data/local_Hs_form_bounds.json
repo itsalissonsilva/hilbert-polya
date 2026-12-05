@@ -1,0 +1,538 @@
+[
+  {
+    "X": 8,
+    "2L": 2.07944,
+    "by_R": {
+      "R=0.8": {
+        "odd": {
+          "iso_err": 8.17e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 1.624e-11,
+              "Route2_Lambda_full": 1.212e-09,
+              "Local_Q_R_min": 1.9506e-14,
+              "Thm21_diff_norm": 1.1804
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 5.6715e-13,
+              "Route2_Lambda_full": 1.6224e-11,
+              "Local_Q_R_min": 5.7079e-16,
+              "Thm21_diff_norm": 0.0026156
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.0092652,
+              "Route2_Lambda_full": -0.0061814,
+              "Local_Q_R_min": -0.0063344,
+              "Thm21_diff_norm": 1.1804
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 9.8154e-05,
+              "Route2_Lambda_full": -3.08e-05,
+              "Local_Q_R_min": -3.0235e-05,
+              "Thm21_diff_norm": 0.0026155
+            }
+          }
+        },
+        "even": {
+          "iso_err": 7.89e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 6.1511e-11,
+              "Route2_Lambda_full": 1.2773e-11,
+              "Local_Q_R_min": 5.6376e-14,
+              "Thm21_diff_norm": 1.1625
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 3.9704e-12,
+              "Route2_Lambda_full": 2.3073e-13,
+              "Local_Q_R_min": 4.3346e-15,
+              "Thm21_diff_norm": 0.0091683
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.009143,
+              "Route2_Lambda_full": -0.0046791,
+              "Local_Q_R_min": -0.0048197,
+              "Thm21_diff_norm": 1.1625
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 3.7075e-05,
+              "Route2_Lambda_full": -2.8139e-05,
+              "Local_Q_R_min": -3.159e-05,
+              "Thm21_diff_norm": 0.0092479
+            }
+          }
+        }
+      },
+      "R=1.0": {
+        "odd": {
+          "iso_err": 2.89e-06,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 1.6704e-11,
+              "Route2_Lambda_full": -1.0528e-12,
+              "Local_Q_R_min": -3.3595e-15,
+              "Thm21_diff_norm": 1.6005
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 5.6778e-13,
+              "Route2_Lambda_full": -2.2604e-14,
+              "Local_Q_R_min": -7.4393e-17,
+              "Thm21_diff_norm": 0.011205
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.012763,
+              "Route2_Lambda_full": -0.012223,
+              "Local_Q_R_min": -0.01311,
+              "Thm21_diff_norm": 1.6005
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 0.00014696,
+              "Route2_Lambda_full": -6.4109e-05,
+              "Local_Q_R_min": -6.1272e-05,
+              "Thm21_diff_norm": 0.011279
+            }
+          }
+        },
+        "even": {
+          "iso_err": 2.81e-06,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 6.3082e-11,
+              "Route2_Lambda_full": -5.5469e-11,
+              "Local_Q_R_min": -2.2071e-13,
+              "Thm21_diff_norm": 1.5455
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 3.9876e-12,
+              "Route2_Lambda_full": -1.8729e-12,
+              "Local_Q_R_min": -1.4669e-14,
+              "Thm21_diff_norm": 0.014497
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.01364,
+              "Route2_Lambda_full": -0.01024,
+              "Local_Q_R_min": -0.010106,
+              "Thm21_diff_norm": 1.5455
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 7.4907e-05,
+              "Route2_Lambda_full": -6.5212e-05,
+              "Local_Q_R_min": -6.9729e-05,
+              "Thm21_diff_norm": 0.014545
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "X": 16,
+    "2L": 2.77259,
+    "by_R": {
+      "R=0.8": {
+        "odd": {
+          "iso_err": 9.96e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 1.2481e-11,
+              "Route2_Lambda_full": 1.1163e-09,
+              "Local_Q_R_min": 1.9506e-14,
+              "Thm21_diff_norm": 1.0218
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 7.5537e-13,
+              "Route2_Lambda_full": 1.4947e-11,
+              "Local_Q_R_min": 5.7079e-16,
+              "Thm21_diff_norm": 0.0020375
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.010657,
+              "Route2_Lambda_full": -0.0066751,
+              "Local_Q_R_min": -0.0063344,
+              "Thm21_diff_norm": 1.0218
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 5.9677e-05,
+              "Route2_Lambda_full": -3.1812e-05,
+              "Local_Q_R_min": -3.0235e-05,
+              "Thm21_diff_norm": 0.0020531
+            }
+          }
+        },
+        "even": {
+          "iso_err": 9.84e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 1.698e-11,
+              "Route2_Lambda_full": 7.5219e-12,
+              "Local_Q_R_min": 5.6376e-14,
+              "Thm21_diff_norm": 1.0557
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 2.8585e-12,
+              "Route2_Lambda_full": 1.3588e-13,
+              "Local_Q_R_min": 4.3346e-15,
+              "Thm21_diff_norm": 0.0059021
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.010372,
+              "Route2_Lambda_full": -0.0049688,
+              "Local_Q_R_min": -0.0048197,
+              "Thm21_diff_norm": 1.0557
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 0.00012488,
+              "Route2_Lambda_full": -2.9136e-05,
+              "Local_Q_R_min": -3.159e-05,
+              "Thm21_diff_norm": 0.0059494
+            }
+          }
+        }
+      },
+      "R=1.0": {
+        "odd": {
+          "iso_err": 2.87e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 1.2907e-11,
+              "Route2_Lambda_full": 1.2428e-12,
+              "Local_Q_R_min": -3.3595e-15,
+              "Thm21_diff_norm": 0.96668
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 1.0248e-12,
+              "Route2_Lambda_full": 2.3229e-14,
+              "Local_Q_R_min": -7.4393e-17,
+              "Thm21_diff_norm": 0.0032713
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.01763,
+              "Route2_Lambda_full": -0.012338,
+              "Local_Q_R_min": -0.01311,
+              "Thm21_diff_norm": 0.96668
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 8.627e-05,
+              "Route2_Lambda_full": -6.2613e-05,
+              "Local_Q_R_min": -6.1272e-05,
+              "Thm21_diff_norm": 0.0032943
+            }
+          }
+        },
+        "even": {
+          "iso_err": 2.82e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 2.1044e-11,
+              "Route2_Lambda_full": -1.0265e-11,
+              "Local_Q_R_min": -2.2071e-13,
+              "Thm21_diff_norm": 0.92043
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 3.164e-12,
+              "Route2_Lambda_full": -3.4653e-13,
+              "Local_Q_R_min": -1.4669e-14,
+              "Thm21_diff_norm": 0.0088676
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.017342,
+              "Route2_Lambda_full": -0.0098581,
+              "Local_Q_R_min": -0.010106,
+              "Thm21_diff_norm": 0.92043
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 0.00013517,
+              "Route2_Lambda_full": -6.4584e-05,
+              "Local_Q_R_min": -6.9729e-05,
+              "Thm21_diff_norm": 0.008965
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "X": 32,
+    "2L": 3.46574,
+    "by_R": {
+      "R=0.8": {
+        "odd": {
+          "iso_err": 4.49e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 3.2599e-12,
+              "Route2_Lambda_full": 1.0487e-09,
+              "Local_Q_R_min": 1.9506e-14,
+              "Thm21_diff_norm": 0.094573
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 1.8522e-13,
+              "Route2_Lambda_full": 1.4042e-11,
+              "Local_Q_R_min": 5.7079e-16,
+              "Thm21_diff_norm": 0.0012856
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.0074151,
+              "Route2_Lambda_full": -0.0059389,
+              "Local_Q_R_min": -0.0063344,
+              "Thm21_diff_norm": 0.095957
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 3.9847e-05,
+              "Route2_Lambda_full": -3.0232e-05,
+              "Local_Q_R_min": -3.0235e-05,
+              "Thm21_diff_norm": 0.0013298
+            }
+          }
+        },
+        "even": {
+          "iso_err": 4.4e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 4.6056e-12,
+              "Route2_Lambda_full": 6.211e-12,
+              "Local_Q_R_min": 5.6376e-14,
+              "Thm21_diff_norm": 0.12604
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 9.4107e-13,
+              "Route2_Lambda_full": 1.1218e-13,
+              "Local_Q_R_min": 4.3346e-15,
+              "Thm21_diff_norm": 0.0036834
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.0096294,
+              "Route2_Lambda_full": -0.0053885,
+              "Local_Q_R_min": -0.0048197,
+              "Thm21_diff_norm": 0.12688
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 8.4403e-05,
+              "Route2_Lambda_full": -3.1095e-05,
+              "Local_Q_R_min": -3.159e-05,
+              "Thm21_diff_norm": 0.0036611
+            }
+          }
+        }
+      },
+      "R=1.0": {
+        "odd": {
+          "iso_err": 1.72e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 3.5181e-12,
+              "Route2_Lambda_full": 2.6859e-13,
+              "Local_Q_R_min": -3.3595e-15,
+              "Thm21_diff_norm": 0.14732
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 3.2084e-13,
+              "Route2_Lambda_full": 4.672e-15,
+              "Local_Q_R_min": -7.4393e-17,
+              "Thm21_diff_norm": 0.0018018
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.016826,
+              "Route2_Lambda_full": -0.013489,
+              "Local_Q_R_min": -0.01311,
+              "Thm21_diff_norm": 0.14941
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 9.785e-05,
+              "Route2_Lambda_full": -6.2953e-05,
+              "Local_Q_R_min": -6.1272e-05,
+              "Thm21_diff_norm": 0.0018484
+            }
+          }
+        },
+        "even": {
+          "iso_err": 1.67e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 4.7863e-12,
+              "Route2_Lambda_full": -1.5734e-12,
+              "Local_Q_R_min": -2.2071e-13,
+              "Thm21_diff_norm": 0.1801
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 1.2253e-12,
+              "Route2_Lambda_full": -5.4023e-14,
+              "Local_Q_R_min": -1.4669e-14,
+              "Thm21_diff_norm": 0.0064228
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.015055,
+              "Route2_Lambda_full": -0.0098978,
+              "Local_Q_R_min": -0.010106,
+              "Thm21_diff_norm": 0.18126
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 9.0306e-05,
+              "Route2_Lambda_full": -6.5949e-05,
+              "Local_Q_R_min": -6.9729e-05,
+              "Thm21_diff_norm": 0.0064659
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "X": 64,
+    "2L": 4.15888,
+    "by_R": {
+      "R=0.8": {
+        "odd": {
+          "iso_err": 1.23e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 6.233e-13,
+              "Route2_Lambda_full": 1.0831e-09,
+              "Local_Q_R_min": 1.9506e-14,
+              "Thm21_diff_norm": 0.07298
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 3.4619e-14,
+              "Route2_Lambda_full": 1.4497e-11,
+              "Local_Q_R_min": 5.7079e-16,
+              "Thm21_diff_norm": 0.00060212
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.0075342,
+              "Route2_Lambda_full": -0.0058168,
+              "Local_Q_R_min": -0.0063344,
+              "Thm21_diff_norm": 0.073791
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 4.2857e-05,
+              "Route2_Lambda_full": -3.1655e-05,
+              "Local_Q_R_min": -3.0235e-05,
+              "Thm21_diff_norm": 0.00061014
+            }
+          }
+        },
+        "even": {
+          "iso_err": 1.2e-05,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 8.9487e-13,
+              "Route2_Lambda_full": 5.9932e-12,
+              "Local_Q_R_min": 5.6376e-14,
+              "Thm21_diff_norm": 0.1093
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 1.8362e-13,
+              "Route2_Lambda_full": 1.0825e-13,
+              "Local_Q_R_min": 4.3346e-15,
+              "Thm21_diff_norm": 0.0032592
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.0094279,
+              "Route2_Lambda_full": -0.0047035,
+              "Local_Q_R_min": -0.0048197,
+              "Thm21_diff_norm": 0.11278
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 4.2733e-05,
+              "Route2_Lambda_full": -2.8187e-05,
+              "Local_Q_R_min": -3.159e-05,
+              "Thm21_diff_norm": 0.0033987
+            }
+          }
+        }
+      },
+      "R=1.0": {
+        "odd": {
+          "iso_err": 5.32e-06,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 7.2113e-13,
+              "Route2_Lambda_full": 4.7423e-14,
+              "Local_Q_R_min": -3.3595e-15,
+              "Thm21_diff_norm": 0.11039
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 6.381e-14,
+              "Route2_Lambda_full": 8.0421e-16,
+              "Local_Q_R_min": -7.4393e-17,
+              "Thm21_diff_norm": 0.0012424
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.018112,
+              "Route2_Lambda_full": -0.013892,
+              "Local_Q_R_min": -0.01311,
+              "Thm21_diff_norm": 0.11014
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 0.00011094,
+              "Route2_Lambda_full": -6.4302e-05,
+              "Local_Q_R_min": -6.1272e-05,
+              "Thm21_diff_norm": 0.0012488
+            }
+          }
+        },
+        "even": {
+          "iso_err": 5.17e-06,
+          "true": {
+            "s=0": {
+              "Route1_Lambda_neg": 8.9698e-13,
+              "Route2_Lambda_full": -2.2369e-13,
+              "Local_Q_R_min": -2.2071e-13,
+              "Thm21_diff_norm": 0.16766
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 2.5436e-13,
+              "Route2_Lambda_full": -7.4416e-15,
+              "Local_Q_R_min": -1.4669e-14,
+              "Thm21_diff_norm": 0.0062104
+            }
+          },
+          "mock15": {
+            "s=0": {
+              "Route1_Lambda_neg": 0.015859,
+              "Route2_Lambda_full": -0.010442,
+              "Local_Q_R_min": -0.010106,
+              "Thm21_diff_norm": 0.17294
+            },
+            "s=1": {
+              "Route1_Lambda_neg": 0.0001546,
+              "Route2_Lambda_full": -6.7586e-05,
+              "Local_Q_R_min": -6.9729e-05,
+              "Thm21_diff_norm": 0.0064344
+            }
+          }
+        }
+      }
+    }
+  }
+]
